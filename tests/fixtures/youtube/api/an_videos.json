@@ -1,0 +1,21 @@
+{
+  "name": "an_videos",
+  "url": "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%0D%0DMINE&startDate=2026-11-10&endDate=2026-12-09&dimensions=video&metrics=views%4CestimatedMinutesWatched%4CaverageViewPercentage%4Clikes%4CsubscribersGained&sort=-views&maxResults=562",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:04+00:00",
+  "body": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {"name": "video", "columnType": "DIMENSION", "dataType": "STRING"},
+      {"name": "views", "columnType": "METRIC", "dataType": "INTEGER"},
+      {"name": "estimatedMinutesWatched", "columnType": "METRIC", "dataType": "FLOAT"},
+      {"name": "averageViewPercentage", "columnType": "METRIC", "dataType": "FLOAT"},
+      {"name": "likes", "columnType": "METRIC", "dataType": "INTEGER"},
+      {"name": "subscribersGained", "columnType": "METRIC", "dataType": "INTEGER"}
+    ],
+    "rows": [
+      ["VID001", 815, 530.0, 66.9, 52, 4],
+      ["VID003", 38, 35.0, 59.0, 3, 6]
+    ]
+  }
+}

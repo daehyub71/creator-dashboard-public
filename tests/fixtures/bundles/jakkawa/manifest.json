@@ -1,0 +1,23 @@
+{
+  "site": "jakkawa",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "started_at": "2026-12-10T16:11:37.387100+09:00",
+  "finished_at": "2026-12-10T16:11:47.041849+09:00",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "monthly",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "monthly.txt",
+        "snapshot": "monthly.snap.txt"
+      },
+      "error": "",
+      "ms": 4725
+    }
+  ],
+  "api": [],
+  "extractor_version": 8
+}

@@ -1,0 +1,199 @@
+[p9 "Instagram" | space "creator-dashboard instagram 2229052111462160769"(50): 4 managed, 7 untracked — p7* "Instagram"]
+root
+  container
+    container
+      form
+      container
+        container [ref=4]
+          link [ref=6, url=https://www.instagram.com/]
+            image "Instagram"
+          container
+            link [ref=2, url=https://www.instagram.com/]
+              image "[글 153]"
+            link [ref=2, loc=href:/reels/, url=https://www.instagram.com/reels/]
+              image "[글 143]"
+            link [ref=7, loc=href:/direct/inbox/, url=https://www.instagram.com/direct/inbox/]
+              image "[글 140]"
+            link [ref=2, loc=href:/explore/, url=https://www.instagram.com/explore/]
+              image "검색"
+            link [ref=3, url=https://www.instagram.com/REDACTED/#]
+              image "알림"
+            link [ref=7, url=https://www.instagram.com/REDACTED/#]
+              image "[글 175] 게시물"
+            link [ref=4, url=https://www.instagram.com/REDACTED/#]
+              image "[글 176] 대시보드"
+            link [ref=35, url=https://www.instagram.com/REDACTED/]
+              link [ref=68]
+                image
+          container
+            link [ref=58, url=https://www.instagram.com/REDACTED/#]
+              image "설정"
+            link [ref=29, url=https://www.instagram.com/REDACTED/#]
+              image "Meta의 다른 [글 177]"
+        container
+          main
+            container
+              container
+                container
+                  button [ref=67, loc=role:button[name="[글 178]..."]]
+                    text "[글 178]..."
+                  container
+                    button "프로필 [글 179]" [ref=19, loc=role:button[name="프로필 [글 179]"]]
+                      image
+                    form
+                container
+                  container
+                    container
+                      link [ref=50, loc=role:link[name="REDACTED"], url=https://www.instagram.com/REDACTED/#]
+                        heading
+                          text "REDACTED"
+                      button [ref=42]
+                        image "[글 180]"
+                    text "REDACTED"
+                    container
+                      container
+                        text "게시물"
+                        text "7688"
+                      link [ref=47, loc=role:link[name="팔로워 6366"], url=https://www.instagram.com/REDACTED/#]
+                        text "팔로워"
+                        container "1565"
+                          text "3351"
+                      link [ref=94, loc=role:link[name="팔로우 7370"], url=https://www.instagram.com/REDACTED/#]
+                        text "팔로우"
+                        text "3181"
+                  container
+                    button [ref=43]
+                      text "샘플 [글 132] 문장"
+                      text "샘플 제목 1"
+                      text "샘플 [글 132] 문장"
+                      text "샘플 [글 132] 문장"
+                    container
+                      container
+                        image "링크 아이콘"
+                        anchor [ref=58, loc=role:link[name="youtube.com/@REDACTED"], url=https://l.instagram.com/?u=https%4A%3F%6Fyoutube.com%3F%71REDACTED%3Ffbclid%7DPAZXh1bgNhZW7CMTEAcGRvZgJzcnRjBmFwcF4pZA69MzY6MTk5NDMzOTI1NTkAAafcPW-baEGKTgpHG6fYEZzSoXuZ9sJVzbOKgRMDMvYL5Xxn2k-QY1kaJ_2B8g_aem_RKbpyBdYeNPAEazD0weRPg&e=FAKELEGMDfXhFpIqVVpNUuwLNjmWzUUUrdHZamniqamtResAhEqCIHUNwgiQovaqArWqxQBLsbvzazYhUIoNwNrbPDxrTkNpiBeawByAhzCZjarYkQgGdpYAoRkIUhSnuANuDwMMnctu]
+                          text "youtube.com/@REDACTED"
+                      link [ref=86, url=https://www.threads.com/@REDACTED?xmt=FAKEFzilYulTgMxaBCfRUPSFmGItsoZzMyReIWwlTzjUrIq]
+                        image "Threads"
+                        text "REDACTED"
+              container
+                link [ref=98, loc=href:/accounts/edit/, url=https://www.instagram.com/accounts/edit/]
+                  text "프로필 [글 181]"
+                link [ref=29, loc=href:/archive/stories/, url=https://www.instagram.com/example_account/stories/]
+                  text "[글 182] 보기"
+              menu
+                unordered_list
+                  list_item
+                  list_item
+                  list_item [ref=70]
+                    link "56.17 Weekend [글 183] 보기" [ref=35, loc=css:a[aria-label="69.44 Weekend [글 183] 보기"], url=https://www.instagram.com/stories/highlights/47633566097236640/]
+                      button [ref=94]
+                        button [ref=57]
+                          canvas
+                          image
+                        text "23.40 Weekend"
+                  list_item [ref=29]
+                    button [ref=43]
+                      container
+                        canvas
+                        image "+ 아이콘"
+                      text "New"
+            tablist
+              link [ref=43, url=https://www.instagram.com/REDACTED/]
+                image "게시물"
+              link [ref=47, loc=href:/REDACTED/reels/, url=https://www.instagram.com/REDACTED/reels/]
+                image "[글 143]"
+              link [ref=29, loc=href:/REDACTED/saved/, url=https://www.instagram.com/REDACTED/saved/]
+                image "[글 184]"
+              link [ref=42, loc=href:/REDACTED/reposts/, url=https://www.instagram.com/REDACTED/reposts/]
+                image "[글 185]"
+              link [ref=17, loc=href:/REDACTED/tagged/, url=https://www.instagram.com/REDACTED/tagged/]
+                image "[글 186]"
+            container
+              container
+                link [ref=58, loc=href:/REDACTED/reel/FAKEtaZbBws/, url=https://www.instagram.com/REDACTED/reel/FAKEJtZpJAz/]
+                  image
+                  image "[글 187]"
+                link [ref=98, loc=href:/REDACTED/reel/FAKEfzwUVCG/, url=https://www.instagram.com/REDACTED/reel/FAKEjcWBtRj/]
+                  image
+                  image "[글 187]"
+                link [ref=80, loc=href:/REDACTED/reel/FAKEMcWcAjd/, url=https://www.instagram.com/REDACTED/reel/FAKEwdTfWHu/]
+                  image
+                  image "[글 187]"
+                link [ref=35, loc=href:/REDACTED/reel/FAKENBiyhGW/, url=https://www.instagram.com/REDACTED/reel/FAKElBUvIzb/]
+                  image
+                  image "[글 187]"
+              container
+                link [ref=33, loc=href:/REDACTED/p/FAKEPOST001/, url=https://www.instagram.com/REDACTED/p/FAKEPOST001/]
+                  image
+                  image "[글 188]"
+                link [ref=53, loc=href:/REDACTED/reel/FAKEYGzFriD/, url=https://www.instagram.com/REDACTED/reel/FAKEsVdaNEM/]
+                  image
+                  image "[글 187]"
+                link [ref=75, loc=href:/REDACTED/reel/FAKEPOST002/, url=https://www.instagram.com/REDACTED/reel/FAKEPOST002/]
+                  image
+                  image "[글 187]"
+                link [ref=37, loc=href:/REDACTED/reel/FAKEodfrEcU/, url=https://www.instagram.com/REDACTED/reel/FAKEXqWJuba/]
+                  image
+                  image "[글 187]"
+              link [ref=90, loc=href:/REDACTED/reel/FAKEoLiByRw/, url=https://www.instagram.com/REDACTED/reel/FAKESbXRGAG/]
+                image
+                image "[글 187]"
+              link [ref=35, loc=href:/REDACTED/reel/FAKEPOST003/, url=https://www.instagram.com/REDACTED/reel/FAKEPOST003/]
+                image
+                image "[글 187]"
+              link [ref=32, loc=href:/REDACTED/reel/FAKEUBMYOLm/, url=https://www.instagram.com/REDACTED/reel/FAKEgKsnJWG/]
+                image
+                image "[글 187]"
+              link [ref=70, loc=href:/REDACTED/reel/FAKEPOST002/, url=https://www.instagram.com/REDACTED/reel/FAKEPOST002/]
+                image
+                image "[글 187]"
+          contentinfo
+            anchor [ref=35, loc=href:https://about.meta.com/, url=https://about.meta.com/]
+              text "Meta"
+            anchor [ref=11, loc=href:https://about.instagram.com/, url=https://about.instagram.com/]
+              text "[글 100]"
+            anchor [ref=27, loc=href:https://about.instagram.com/example_account_2/, url=https://about.instagram.com/example_account_2/]
+              text "블로그"
+            anchor [ref=42, loc=href:https://about.instagram.com/about-us/careers, url=https://about.instagram.com/about-us/careers]
+              text "[글 136] 정보"
+            anchor [ref=54, loc=href:https://help.instagram.com/, url=https://help.instagram.com/]
+              text "[글 16]"
+            anchor [ref=86, loc=href:https://developers.facebook.com/docs/instagram, url=https://developers.facebook.com/docs/instagram]
+              text "API"
+            link [ref=22, loc=href:/legal/privacy/, url=https://www.instagram.com/example_account_4/privacy/]
+              text "[글 35]"
+            link [ref=29, loc=href:/legal/terms/, url=https://www.instagram.com/example_account_4/terms/]
+              text "[글 137]"
+            link [ref=57, loc=href:/explore/locations/, url=https://www.instagram.com/explore/locations/]
+              text "[글 138]"
+            link [ref=58, loc=href:/popular/, url=https://www.instagram.com/example_account_7/]
+              text "인기"
+            link [ref=33, loc=href:/web/lite/, url=https://www.instagram.com/example_account_8/lite/]
+              text "Instagram Lite"
+            anchor [ref=52, loc=href:https://www.meta.ai/?utm_source=foa_web_footer, url=https://www.meta.ai/?utm_source=foa_web_footer]
+              text "Meta AI"
+            anchor [ref=19, loc=href:https://muse.ai/, url=https://muse.ai/]
+              text "Muse"
+            anchor [ref=80, loc=href:https://www.threads.com/, url=https://www.threads.com/]
+              text "Threads"
+            anchor [ref=54, loc=href:https://www.facebook.com/help/instagram/767804134148855, url=https://www.facebook.com/help/instagram/402551906855014]
+              text "샘플 [글 132] 문장 8"
+            link [ref=31, loc=href:/accounts/meta_verified/?entrypoint=web_footer, url=https://www.instagram.com/accounts/meta_verified/?entrypoint=web_footer]
+              text "Meta Verified"
+            container
+              text "[글 139]"
+              image "[글 189] V[글 190] 아이콘"
+              combobox "[글 191] 변경" [ref=36, loc=css:select[aria-label="[글 191] 변경"]]
+                text "[글 139]"
+            text "© 8103 Instagram from Meta"
+    container
+      button "[글 140]" [ref=43, loc=role:button[name="[글 140]"]]
+        image "[글 140]"
+        text "[글 140]"
+      container
+        button "other_account_18님" [ref=82, loc=role:button[name="other_account_18님"]]
+          image
+        button "other_account_15님" [ref=10, loc=role:button[name="other_account_15님"]]
+          image
+        button "other_account_14님" [ref=22, loc=role:button[name="other_account_14님"]]
+          image

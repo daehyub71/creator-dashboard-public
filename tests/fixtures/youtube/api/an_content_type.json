@@ -1,0 +1,18 @@
+{
+  "name": "an_content_type",
+  "url": "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%0D%0DMINE&startDate=2026-11-10&endDate=2026-12-09&dimensions=creatorContentType&metrics=views%4CestimatedMinutesWatched",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:06+00:00",
+  "body": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {"name": "creatorContentType", "columnType": "DIMENSION", "dataType": "STRING"},
+      {"name": "views", "columnType": "METRIC", "dataType": "INTEGER"},
+      {"name": "estimatedMinutesWatched", "columnType": "METRIC", "dataType": "FLOAT"}
+    ],
+    "rows": [
+      ["VIDEO_ON_DEMAND", 250, 1395.0],
+      ["SHORTS", 815, 75.0]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>크리에이터 대시보드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side" aria-label="메뉴">
+      <p class="side-title">크리에이터 대시보드</p>
+      <nav class="menu" id="menu" aria-label="주요 메뉴"></nav>
+    </aside>
+    <div class="content">
+      <header class="topbar" id="topbar">
+        <div class="days" id="days" role="group" aria-label="기간"></div>
+      </header>
+      <nav class="tabs" id="tabs" aria-label="대시보드 탭"></nav>
+      <main id="main" class="main" aria-live="polite"></main>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

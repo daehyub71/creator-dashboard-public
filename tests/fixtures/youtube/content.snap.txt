@@ -1,0 +1,308 @@
+[p9 "채널 통계 - YouTube Studio" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "채널 통계 - YouTube Studio"]
+root
+  container
+    text "채널 통계"
+    container
+      container
+        button "메뉴 [글 367]" [ref=795, loc=role:button[name="메뉴 [글 367]"]]
+          svg_root
+        anchor "YouTube 스튜디오 대시보드" [ref=600, loc=role:link[name="YouTube 스튜디오 대시보드"], url=https://studio.youtube.com/channel/REDACTED]
+          image
+        button "[글 368]" [ref=230, loc=css:button[aria-label="[글 368]"]]
+          text "[글 368]"
+        container [ref=557]
+          svg_root
+          form
+            textbox [ref=550, loc=css:input[placeholder="[글 320] 채널 [글 201]"]]
+              text "[글 320] 채널 [글 201]"
+        container
+          container
+            button "[글 16]" [ref=179, loc=role:button[name="[글 16]"]]
+              svg_root
+            button "알림" [ref=424, loc=role:button[name="알림"]]
+              svg_root
+          container
+            svg_root
+            button [ref=358, loc=role:button[name="YouTube [글 369]"]]
+              svg_root
+              text "YouTube [글 369]"
+              svg_root
+          container [ref=282]
+            button "[글 370]" [ref=404, loc=css:button[aria-label="[글 370]"]]
+              svg_root
+              text "[글 370]"
+          container "계정"
+            button "Account" [ref=551, loc=css:button[aria-label="Account"]]
+              image
+      container
+        navigation [ref=533]
+          container
+            container [ref=844]
+            image
+            container
+              text "[글 320] 채널"
+              text "REDACTED"
+          menu
+            list_item
+              menuitem [ref=785, loc=role:menuitem[name="대시보드"], url=https://studio.youtube.com/channel/REDACTED]
+                container [ref=269]
+                  svg_root
+                  text "대시보드"
+            list_item
+              menuitem [ref=273, loc=href:/channel/REDACTED/videos/upload, url=https://studio.youtube.com/channel/REDACTED/videos/upload]
+                container [ref=512]
+                  svg_root
+                  text "콘텐츠"
+            list_item
+              menuitem [ref=102, loc=href:/channel/REDACTED/analytics/hub_overview, url=https://studio.youtube.com/channel/REDACTED/analytics/hub_overview]
+                container [ref=184]
+                  svg_root
+                  text "인사이트"
+            list_item
+              menuitem [ref=358, loc=href:/channel/REDACTED/comments/inbox, url=https://studio.youtube.com/channel/REDACTED/comments/inbox]
+                container [ref=662]
+                  svg_root
+                  text "[글 50]"
+            list_item
+              menuitem [ref=552, loc=href:/channel/REDACTED/translations, url=https://studio.youtube.com/channel/REDACTED/translations]
+                container [ref=626]
+                  svg_root
+                  text "[글 371]"
+            list_item
+              menuitem [ref=485, loc=href:/channel/REDACTED/copyright, url=https://studio.youtube.com/channel/REDACTED/copyright]
+                container [ref=655]
+                  svg_root
+                  text "콘텐츠 [글 372]"
+            list_item
+              menuitem [ref=217, loc=href:/channel/REDACTED/monetization/overview, url=https://studio.youtube.com/channel/REDACTED/monetization/overview]
+                container [ref=692]
+                  svg_root
+                  text "수익 [글 373]"
+            list_item
+              menuitem [ref=852, loc=href:/channel/REDACTED/editing/profile, url=https://studio.youtube.com/channel/REDACTED/editing/profile]
+                container [ref=697]
+                  svg_root
+                  text "[글 374]"
+            list_item
+              menuitem [ref=280, loc=href:/channel/REDACTED/creator_music, url=https://studio.youtube.com/channel/REDACTED/creator_music]
+                container [ref=610]
+                  svg_root
+                  text "[글 375]"
+          unordered_list
+            list_item
+              button [ref=185, loc=role:button[name="설정"]]
+                svg_root
+                text "설정"
+            list_item
+              container [ref=243]
+                button [ref=277, loc=role:button[name="[글 376]"]]
+                  svg_root
+                  text "[글 376]"
+        container
+          container
+            heading
+              text "채널 통계"
+            button [ref=756, loc=role:button[name="[글 377]"]]
+              text "[글 377]"
+          tablist
+            tab [ref=733, loc=role:tab[name="[글 378]"]]
+              text "[글 378]"
+            tab [ref=890, loc=role:tab[name="콘텐츠"]]
+              text "콘텐츠"
+            tab [ref=748, loc=role:tab[name="[글 379]"]]
+              text "[글 379]"
+            tab [ref=545, loc=role:tab[name="[글 380]"]]
+              text "[글 380]"
+          listitem
+            tablist
+              tab "전체" [ref=171]
+                text "전체"
+              tab "동영상" [ref=468, loc=css:button[aria-label="동영상"]]
+                text "동영상"
+              tab "Shorts" [ref=424, loc=css:button[aria-label="Shorts"]]
+                text "Shorts"
+              tab "[글 381]" [ref=857, loc=css:button[aria-label="[글 381]"]]
+                text "[글 381]"
+              tab "[글 382]" [ref=418]
+                text "[글 382]"
+          container
+            listitem
+              container
+                heading
+                  text "주요 [글 383]"
+                tablist
+                  tab "7일" [ref=777, loc=css:button[aria-label="7일"]]
+                    text "7일"
+                  tab "28일" [ref=391, loc=css:button[aria-label="28일"]]
+                    text "28일"
+                  tab "90일" [ref=506, loc=css:button[aria-label="90일"]]
+                    text "90일"
+                  comboboxgrouping [ref=378]
+                    text "더보기"
+                    svg_root
+              list
+                listitem
+                  list
+                    listitem
+                      button [ref=804]
+                        heading
+                          text "조회수"
+                        container
+                          group
+                            text "3.5만"
+                            image "이전 28일 [글 384]: 69% [글 385]" [ref=547]
+                              image
+                                svg_root
+                          application [ref=727]
+                            svg_root "2026. 11. 11. 2026. 12. 8. 3.6천 9.3천 579 4 4 4 4 7 4 4 4 6 7 8 0 3 8 7"
+                              text "2026. 11. 11."
+                              text "2026. 12. 8."
+                              text "5.6천"
+                              text "4.3천"
+                              text "341"
+                              text "8"
+                              text "0"
+                              text "7"
+                              text "6"
+                              text "6"
+                              text "8"
+                              text "6"
+                              text "4"
+                              text "4"
+                              text "8"
+                              text "4"
+                              text "7"
+                              text "3"
+                              text "7"
+                              text "2"
+                            text "조회수"
+                listitem
+                  list
+                    listitem
+                      button [ref=175]
+                        container
+                          text "[글 386] 조회수"
+                          group
+                            text "5.8천"
+                            image "이전 28일 [글 384]: 944% [글 385]" [ref=553]
+                              image
+                                svg_root
+                        application [ref=506]
+                          svg_root "549 627 4"
+                            text "206"
+                            text "583"
+                            text "3"
+                          text "[글 386] 조회수"
+                    listitem
+                      button [ref=261]
+                        container
+                          text "좋아요"
+                          group
+                            text "433"
+                            image "이전 28일 [글 384]: 56% [글 385]" [ref=832]
+                              image
+                                svg_root
+                        application [ref=938]
+                          svg_root "52 7 -45"
+                            text "86"
+                            text "4"
+                            text "-72"
+                          text "좋아요"
+                    listitem
+                      button [ref=622]
+                        container
+                          text "구독자 수"
+                          group
+                            text "+28"
+                            image "이전 28일 [글 384]: 33% [글 385]" [ref=216]
+                              image
+                                svg_root
+                        application [ref=418]
+                          svg_root "+6 +4 0"
+                            text "+7"
+                            text "+8"
+                            text "3"
+                          text "구독자 수"
+            listitem
+              list
+                listitem
+                  button [ref=911]
+                    container
+                      heading
+                        text "[글 387]"
+                      text "지난 28일"
+                    container
+                      group
+                        text "18.7%"
+                        text "[글 388]"
+                      group
+                        text "98.8%"
+                        text "[글 389]"
+                listitem
+                  button [ref=801]
+                    container
+                      heading
+                        text "[글 390] Shorts [글 391]"
+                      text "‎⁨조회수⁩ • ⁨지난 28일⁩"
+                    container
+                      tablist
+                        tab "전체" [ref=816]
+                          text "전체"
+                        tab "외부" [ref=405, loc=css:button[aria-label="외부"]]
+                          text "외부"
+                        tab "YouTube 검색" [ref=756, loc=css:button[aria-label="YouTube 검색"]]
+                          text "YouTube 검색"
+                        tab "[글 44] 동영상" [ref=763, loc=css:button[aria-label="[글 44] 동영상"]]
+                          text "[글 44] 동영상"
+                        tab "[글 382]" [ref=913]
+                          text "[글 382]"
+                      container
+                        listitem
+                          container
+                            text "Shorts 피드"
+                            text "74.2%"
+                        listitem
+                          container
+                            text "YouTube 검색"
+                            text "64.4%"
+                        listitem
+                          container
+                            text "기타 YouTube 기능"
+                            text "4.2%"
+                        listitem
+                          container
+                            text "[글 392] 기능"
+                            text "7.0%"
+                        listitem
+                          container
+                            text "채널 페이지"
+                            text "2.6%"
+                listitem
+                  button [ref=669]
+                    container
+                      heading
+                        text "인기 Shorts 동영상"
+                      text "‎⁨조회수⁩ • ⁨지난 28일⁩"
+                    container
+                      listitem [ref=628]
+                        image
+                        text "샘플 영상 0"
+                        text "3.5천"
+                      listitem [ref=468]
+                        image
+                        text "샘플 영상 4"
+                        text "7.2천"
+                      listitem [ref=999]
+                        image
+                        text "샘플 영상 2"
+                        text "7.4천"
+                      listitem [ref=361]
+                        image
+                        text "샘플 영상 4"
+                        text "7.6천"
+                      listitem [ref=912]
+                        image
+                        text "샘플 영상 80"
+                        text "1.7천"
+  svg_root
+  container [ref=871]

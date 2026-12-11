@@ -1,0 +1,68 @@
+{
+  "id": "bookk",
+  "name": "부크크",
+  "category": "sales",
+  "kind": "ego",
+  "schedule": "daily",
+  "login": {
+    "signs": [
+      "login",
+      "nid.naver.com"
+    ],
+    "method": "naver_button",
+    "button": "text=네이버 로그인"
+  },
+  "pages": [
+    {
+      "id": "deposit",
+      "url": "https://bookk.co.kr/author/profits/deposit",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "deposit_p2",
+      "url": "https://bookk.co.kr/author/profits/deposit?page=2",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "deposit_p3",
+      "url": "https://bookk.co.kr/author/profits/deposit?page=3",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "deposit_p4",
+      "url": "https://bookk.co.kr/author/profits/deposit?page=4",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "deposit_p5",
+      "url": "https://bookk.co.kr/author/profits/deposit?page=5",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    }
+  ],
+  "extractor_version": 1
+}

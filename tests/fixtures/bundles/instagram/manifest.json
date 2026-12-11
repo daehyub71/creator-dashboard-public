@@ -1,0 +1,143 @@
+{
+  "site": "instagram",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "started_at": "2026-12-10T16:20:32.131930+09:00",
+  "finished_at": "2026-12-10T16:22:24.265297+09:00",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "profile",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "profile.txt",
+        "snapshot": "profile.snap.txt"
+      },
+      "error": "",
+      "ms": 7098
+    },
+    {
+      "id": "post_01",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_01.txt",
+        "insights": "post_01_insights.txt",
+        "insights_snapshot": "post_01_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 3827
+    },
+    {
+      "id": "post_02",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_02.txt",
+        "insights": "post_02_insights.txt",
+        "insights_snapshot": "post_02_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 1356
+    },
+    {
+      "id": "post_03",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_03.txt",
+        "insights": "post_03_insights.txt",
+        "insights_snapshot": "post_03_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 3960
+    },
+    {
+      "id": "post_04",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_04.txt",
+        "insights": "post_04_insights.txt",
+        "insights_snapshot": "post_04_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 7477
+    },
+    {
+      "id": "post_05",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_05.txt",
+        "insights": "post_05_insights.txt",
+        "insights_snapshot": "post_05_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 7747
+    },
+    {
+      "id": "post_06",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_06.txt",
+        "insights": "post_06_insights.txt",
+        "insights_snapshot": "post_06_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 4166
+    },
+    {
+      "id": "post_07",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_07.txt",
+        "insights": "post_07_insights.txt",
+        "insights_snapshot": "post_07_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 7999
+    },
+    {
+      "id": "post_08",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_08.txt",
+        "insights": "post_08_insights.txt",
+        "insights_snapshot": "post_08_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 2392
+    },
+    {
+      "id": "post_09",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_09.txt",
+        "insights": "post_09_insights.txt",
+        "insights_snapshot": "post_09_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 4938
+    },
+    {
+      "id": "post_10",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "post_10.txt",
+        "insights": "post_10_insights.txt",
+        "insights_snapshot": "post_10_insights.snap.txt"
+      },
+      "error": "",
+      "ms": 3572
+    }
+  ],
+  "api": [],
+  "extractor_version": 8
+}

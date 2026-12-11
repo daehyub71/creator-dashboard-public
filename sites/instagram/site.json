@@ -1,0 +1,35 @@
+{
+  "id": "instagram",
+  "name": "인스타그램",
+  "category": "channel",
+  "kind": "ego",
+  "schedule": "daily",
+  "vars": {
+    "username": "example_account"
+  },
+  "login": {
+    "signs": [
+      "/accounts/login"
+    ],
+    "method": "none"
+  },
+  "pages": [
+    {
+      "id": "profile",
+      "url": "https://www.instagram.com/{username}/",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    }
+  ],
+  "custom_script": "custom.mjs",
+  "limit_s": 300,
+  "options": {
+    "handle": "{username}",
+    "recent_posts": 10
+  },
+  "extractor_version": 1
+}

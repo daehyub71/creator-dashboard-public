@@ -1,0 +1,67 @@
+{
+  "site": "naver_blog",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "started_at": "2026-12-10T16:11:47.045484+09:00",
+  "finished_at": "2026-12-10T16:12:22.392080+09:00",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "home",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "home.txt",
+        "snapshot": "home.snap.txt"
+      },
+      "error": "",
+      "ms": 8852
+    },
+    {
+      "id": "today",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "today.txt",
+        "snapshot": "today.snap.txt"
+      },
+      "error": "",
+      "ms": 1741
+    },
+    {
+      "id": "visit_pv",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "visit_pv.txt",
+        "snapshot": "visit_pv.snap.txt"
+      },
+      "error": "",
+      "ms": 5456
+    },
+    {
+      "id": "visit",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "visit.txt",
+        "snapshot": "visit.snap.txt"
+      },
+      "error": "",
+      "ms": 7968
+    },
+    {
+      "id": "uv",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "uv.txt",
+        "snapshot": "uv.snap.txt"
+      },
+      "error": "",
+      "ms": 1851
+    }
+  ],
+  "api": [],
+  "extractor_version": 8
+}

@@ -1,0 +1,474 @@
+[p9 "REDACTED : 네이버 블로그" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "REDACTED : 네이버 블로그"]
+root
+  container
+    anchor [ref=3443, loc=href:/REDACTED/stat/uv#lnbMenu, url=https://admin.blog.naver.com/REDACTED/stat/uv#lnbMenu]
+      text "메뉴 [글 94]"
+    anchor [ref=2713, loc=href:/REDACTED/stat/uv#content, url=https://admin.blog.naver.com/REDACTED/stat/uv#content]
+      text "본문 [글 94]"
+    container
+      container
+        heading
+          container
+            anchor [ref=6283, loc=href:https://www.naver.com/, url=https://www.naver.com/]
+              text "NAVER"
+            anchor [ref=5148, loc=role:link[name="blog"], url=https://section.blog.naver.com/]
+              text "blog"
+          anchor [ref=7091, loc=role:link[name="[글 6]"], url=https://admin.blog.naver.com/REDACTED]
+            text "[글 6]"
+        unordered_list
+          list_item
+            anchor [ref=3707, loc=role:link[name="[글 320] 블로그"], url=https://blog.naver.com/MyBlog.naver]
+              text "[글 320] 블로그"
+          list_item
+            anchor [ref=4046, loc=role:link[name="[글 321]"], url=https://admin.blog.naver.com/REDACTED/stat/uv#]
+              text "[글 321]"
+          list_item
+            anchor [ref=3183, loc=role:link[name="블로그 [글 153]"], url=https://section.blog.naver.com/]
+              text "블로그 [글 153]"
+          list_item
+            button [ref=9385, loc=role:button[name="[글 320] 메뉴"], url=https://admin.blog.naver.com/REDACTED/stat/uv#]
+              text "[글 320] 메뉴"
+          list_item
+            container
+              text "[글 322] 링크"
+              unordered_list
+                list_item
+                  anchor [ref=1368, loc=role:link[name="REDACTED [글 10] 보기"], url=javascript:;]
+                    text "REDACTED"
+                    text "[글 10] 보기"
+                list_item
+                  anchor [ref=8535, loc=role:link[name="[글 305] 더보기"], url=javascript:;]
+                    text "[글 305] 더보기"
+        table
+          table_row
+            table_cell
+      container
+        container
+          unordered_list
+            list_item
+              anchor [ref=8955, loc=role:link[name="기본 설정"], url=https://admin.blog.naver.com/REDACTED/config/bloginfo]
+                text "기본 설정"
+            list_item
+              anchor [ref=5597, loc=role:link[name="[글 323] 설정"], url=https://admin.blog.naver.com/REDACTED/skin/list]
+                text "[글 323] 설정"
+            list_item
+              anchor [ref=7922, loc=role:link[name="메뉴·글·동영상 [글 6]"], url=https://admin.blog.naver.com/REDACTED/config/topmenu]
+                text "메뉴·글·동영상 [글 6]"
+            list_item
+              anchor [ref=2608, loc=role:link[name="[글 320] 블로그 통계"], url=https://admin.blog.naver.com/REDACTED/stat/today]
+                text "[글 320] 블로그 통계"
+          button [ref=3103, loc=role:button[name="[글 324]"], url=https://admin.blog.naver.com/REDACTED/stat/uv#]
+            text "[글 324]"
+        container
+          container
+            button [ref=3566, loc=role:button[name="블로그 [글 325]"]]
+              text "블로그 [글 325]"
+            paragraph
+              text "[글 326] 블로그 [글 327]"
+              text "[글 328], [글 329]."
+              anchor [ref=1412, loc=role:link[name="닫기"], url=https://admin.blog.naver.com/REDACTED/stat/uv#]
+                text "닫기"
+          button [ref=8278, loc=role:button[name="블로그 [글 330]"]]
+            text "블로그 [글 330]"
+          button [ref=4257, loc=role:button[name="블로그 [글 331]"]]
+            text "블로그 [글 331]"
+        table
+          table_row
+            table_cell
+    container
+      container
+        container
+          container
+            text "오늘"
+            unordered_list
+              list_item
+                anchor [ref=2189, loc=role:link[name="[글 227]"], url=https://admin.blog.naver.com/REDACTED/stat/today]
+                  text "[글 227]"
+          container
+            text "방문 [글 230]"
+            unordered_list
+              list_item
+                anchor [ref=5222, loc=role:link[name="조회수"], url=https://admin.blog.naver.com/REDACTED/stat/visit_pv]
+                  text "조회수"
+              list_item
+                anchor [ref=1191, loc=role:link[name="[글 291]"], url=https://admin.blog.naver.com/REDACTED/stat/uv]
+                  text "[글 291]"
+              list_item
+                anchor [ref=7739, loc=role:link[name="방문 횟수"], url=https://admin.blog.naver.com/REDACTED/stat/visit]
+                  text "방문 횟수"
+              list_item
+                anchor [ref=5483, loc=role:link[name="평균 방문 횟수"], url=https://admin.blog.naver.com/REDACTED/stat/frequency]
+                  text "평균 방문 횟수"
+              list_item
+                anchor [ref=3811, loc=role:link[name="[글 332]"], url=https://admin.blog.naver.com/REDACTED/stat/retention]
+                  text "[글 332]"
+              list_item
+                anchor [ref=3301, loc=role:link[name="평균 사용 시간"], url=https://admin.blog.naver.com/REDACTED/stat/averageDuration]
+                  text "평균 사용 시간"
+          container
+            text "[글 333]"
+            unordered_list
+              list_item
+                anchor [ref=8307, loc=role:link[name="[글 334]"], url=https://admin.blog.naver.com/REDACTED/stat/referer]
+                  text "[글 334]"
+              list_item
+                anchor [ref=8269, loc=role:link[name="[글 335]"], url=https://admin.blog.naver.com/REDACTED/stat/hour_cv]
+                  text "[글 335]"
+              list_item
+                anchor [ref=7430, loc=role:link[name="[글 232]·[글 233]"], url=https://admin.blog.naver.com/REDACTED/stat/demo]
+                  text "[글 232]·[글 233]"
+              list_item
+                anchor [ref=6258, loc=role:link[name="[글 336]"], url=https://admin.blog.naver.com/REDACTED/stat/device]
+                  text "[글 336]"
+              list_item
+                anchor [ref=5001, loc=role:link[name="[글 337] 방문 [글 338]"], url=https://admin.blog.naver.com/REDACTED/stat/relationDist]
+                  text "[글 337] 방문 [글 338]"
+              list_item
+                anchor [ref=3062, loc=role:link[name="[글 339]"], url=https://admin.blog.naver.com/REDACTED/stat/relationDelta]
+                  text "[글 339]"
+              list_item
+                anchor [ref=6605, loc=role:link[name="[글 340]"], url=https://admin.blog.naver.com/REDACTED/stat/relationDemo]
+                  text "[글 340]"
+              list_item
+                anchor [ref=4703, loc=role:link[name="[글 341]"], url=https://admin.blog.naver.com/REDACTED/stat/country]
+                  text "[글 341]"
+          container
+            container
+              text "동영상 [글 230]"
+              text "BETA"
+            unordered_list
+              list_item
+                anchor [ref=6649, loc=role:link[name="[글 342]"], url=https://admin.blog.naver.com/REDACTED/stat/play_count]
+                  text "[글 342]"
+              list_item
+                anchor [ref=8240, loc=role:link[name="[글 343]"], url=https://admin.blog.naver.com/REDACTED/stat/play_time]
+                  text "[글 343]"
+              list_item
+                anchor [ref=2012, loc=role:link[name="[글 344]"], url=https://admin.blog.naver.com/REDACTED/stat/uniq_watcher]
+                  text "[글 344]"
+          container
+            text "[글 234]"
+            unordered_list
+              list_item
+                anchor [ref=2102, loc=role:link[name="조회수 [글 234]"], url=https://admin.blog.naver.com/REDACTED/stat/rank_pv]
+                  text "조회수 [글 234]"
+              list_item
+                anchor [ref=6013, loc=role:link[name="공감수 [글 234]"], url=https://admin.blog.naver.com/REDACTED/stat/rank_like]
+                  text "공감수 [글 234]"
+              list_item
+                anchor [ref=2317, loc=role:link[name="댓글수 [글 234]"], url=https://admin.blog.naver.com/REDACTED/stat/rank_comment]
+                  text "댓글수 [글 234]"
+              list_item
+                anchor [ref=5551, loc=role:link[name="동영상 [글 234]"], url=https://admin.blog.naver.com/REDACTED/stat/rank_play_count]
+                  text "동영상 [글 234]"
+          anchor [ref=9881, loc=role:link[name="블로그 평균 데이터"], url=https://admin.blog.naver.com/REDACTED/stat/average_upperGroup]
+            text "블로그 평균 데이터"
+          anchor [ref=6585, loc=role:link[name="지표 다운로드"], url=https://admin.blog.naver.com/REDACTED/stat/download]
+            text "지표 다운로드"
+        container
+          anchor [ref=4302, loc=href:https://help.naver.com/support/alias/blog/stats/stats.naver, url=https://help.naver.com/support/alias/blog/stats/stats.naver]
+            text "통계 [글 16]"
+          anchor [ref=6177, loc=href:https://creator-advisor.naver.com/naver_blog/REDACTED, url=https://creator-advisor.naver.com/naver_blog/REDACTED]
+            text "크리에이터 [글 345]"
+          container
+            anchor [ref=3621, loc=href:https://section.blog.naver.com/Notice.naver, url=https://section.blog.naver.com/Notice.naver]
+              text "[글 1]"
+            anchor [ref=5071, loc=role:link[name="블로그 [글 13] Tip"], url=https://blog.naver.com/PostList.naver?blogId=blogpeople&from=postList&categoryNo=69&parentCategoryNo=47]
+              text "블로그 [글 13] Tip"
+            anchor "샘플 제목 1" [ref=4898, loc=href:https://talk.naver.com/ct/w7nd6p, url=https://talk.naver.com/ct/w1nd9p]
+              text "블로그 [글 346]"
+      iframe [ref=6076, url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE9=false]
+        root "통계 : 네이버 블로그"
+          container
+            container
+              heading
+                text "[글 291]"
+              anchor [ref=2204, loc=role:link[name="[글 16]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE3=false#]
+                text "[글 16]"
+            container
+              anchor [ref=3248, loc=role:link[name="이전 기간 조회"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE1=false#]
+                text "이전 기간 조회"
+              container
+                text "2026.12.09."
+                button [ref=9869, loc=role:button[name="[글 228]"]]
+                  text "[글 228]"
+              text "다음 기간 없음"
+            menu
+              list_item
+                menuitemradio [ref=1805, loc=role:menuitemradio[name="[글 23]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE9=false#]
+                  text "[글 23]"
+              list_item
+                menuitemradio [ref=5986, loc=role:menuitemradio[name="[글 292]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE7=false#]
+                  text "[글 292]"
+              list_item
+                menuitemradio [ref=3552, loc=role:menuitemradio[name="[글 24]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE4=false#]
+                  text "[글 24]"
+          container
+            text "2026.12.09. 기준"
+            container
+              text "719"
+              text "명"
+          container
+            unordered_list
+              list_item
+                radio [ref=3960]
+                text "전체"
+              list_item
+                radio [ref=2331]
+                text "피이웃"
+              list_item
+                radio [ref=1005]
+                text "서로이웃"
+              list_item
+                radio [ref=4193]
+                text "기타"
+                anchor [ref=9528, loc=role:link[name="정보"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE3=false#]
+                  text "정보"
+            container
+              svg_root "940 807"
+                text "902"
+                text "552"
+              text "580"
+              text "892"
+              table
+                table_row
+                  table_cell
+                    text "25일"
+                    text "11월"
+                  table_cell
+                    text "26일"
+                  table_cell
+                    text "27일"
+                  table_cell
+                    text "28일"
+                  table_cell
+                    text "29일"
+                  table_cell
+                    text "30일"
+                  table_cell
+                    text "1일"
+                    text "12월"
+                  table_cell
+                    text "2일"
+                  table_cell
+                    text "3일"
+                  table_cell
+                    text "4일"
+                  table_cell
+                    text "5일"
+                  table_cell
+                    text "6일"
+                  table_cell
+                    text "7일"
+                  table_cell
+                    text "8일"
+                  table_cell
+                    text "9일"
+            container
+              table
+                text "조회수 목록"
+                table_row
+                  table_cell
+                    text "날짜"
+                  table_cell
+                    text "전체"
+                  table_cell
+                    text "피이웃"
+                  table_cell
+                    text "서로이웃"
+                  table_cell
+                    text "기타"
+                table_row
+                  table_cell
+                    text "2026.12.09. (수)"
+                  table_cell
+                    text "343"
+                  table_cell
+                    text "6"
+                  table_cell
+                    text "58"
+                  table_cell
+                    text "707"
+                table_row
+                  table_cell
+                    text "2026.12.08. (화)"
+                  table_cell
+                    text "807"
+                  table_cell
+                    text "2"
+                  table_cell
+                    text "3"
+                  table_cell
+                    text "317"
+                table_row
+                  table_cell
+                    text "2026.12.07. (월)"
+                  table_cell
+                    text "557"
+                  table_cell
+                    text "8"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "644"
+                table_row
+                  table_cell
+                    text "2026.12.06. (일)"
+                  table_cell
+                    text "330"
+                  table_cell
+                    text "3"
+                  table_cell
+                    text "68"
+                  table_cell
+                    text "446"
+                table_row
+                  table_cell
+                    text "2026.12.05. (토)"
+                  table_cell
+                    text "628"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "35"
+                  table_cell
+                    text "468"
+                table_row
+                  table_cell
+                    text "2026.12.04. (금)"
+                  table_cell
+                    text "863"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "205"
+                table_row
+                  table_cell
+                    text "2026.12.03. (목)"
+                  table_cell
+                    text "423"
+                  table_cell
+                    text "8"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "131"
+                table_row
+                  table_cell
+                    text "2026.12.02. (수)"
+                  table_cell
+                    text "301"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "283"
+                table_row
+                  table_cell
+                    text "2026.12.01. (화)"
+                  table_cell
+                    text "715"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "452"
+                table_row
+                  table_cell
+                    text "2026.11.30. (월)"
+                  table_cell
+                    text "252"
+                  table_cell
+                    text "0"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "780"
+                table_row
+                  table_cell
+                    text "2026.11.29. (일)"
+                  table_cell
+                    text "248"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "53"
+                  table_cell
+                    text "477"
+                table_row
+                  table_cell
+                    text "2026.11.28. (토)"
+                  table_cell
+                    text "216"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "69"
+                  table_cell
+                    text "812"
+                table_row
+                  table_cell
+                    text "2026.11.27. (금)"
+                  table_cell
+                    text "441"
+                  table_cell
+                    text "8"
+                  table_cell
+                    text "2"
+                  table_cell
+                    text "378"
+                table_row
+                  table_cell
+                    text "2026.11.26. (목)"
+                  table_cell
+                    text "890"
+                  table_cell
+                    text "4"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "944"
+                table_row
+                  table_cell
+                    text "2026.11.25. (수)"
+                  table_cell
+                    text "149"
+                  table_cell
+                    text "0"
+                  table_cell
+                    text "7"
+                  table_cell
+                    text "806"
+              text "단위 : 명"
+              text "문의"
+              paragraph
+                text "[글 293]?"
+              anchor [ref=3766, loc=role:link[name="[글 94]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED&isIE5=false#]
+                text "[글 94]"
+      table
+        table_row
+          table_cell
+    anchor [ref=7750, loc=href:http://www.naver.com/rules/service.html, url=http://www.naver.com/rules/service.html]
+      text "[글 34]"
+    anchor [ref=9335, loc=href:http://blog.naver.com/post/blog_use.htm, url=http://blog.naver.com/post/blog_use.htm]
+      text "블로그 [글 363]"
+    anchor [ref=1427, loc=href:http://www.naver.com/rules/privacy.html, url=http://www.naver.com/rules/privacy.html]
+      text "[글 35]"
+    anchor [ref=5697, loc=href:http://www.naver.com/rules/disclaimer.html, url=http://www.naver.com/rules/disclaimer.html]
+      text "[글 364]"
+    anchor [ref=3124, loc=href:javascript:adminMain.showPostProtection(), url=javascript:adminMain.showPostProtection()]
+      text "글 [글 365]"
+    anchor [ref=9908, loc=role:link[name="[글 366]"], url=https://right.naver.com/]
+      text "[글 366]"
+    text "Copyright ©"
+    anchor [ref=8080, loc=href:https://www.navercorp.com/, url=https://www.navercorp.com/]
+      text "NAVER Corp."
+    text "All Rights Reserved."
+    table
+      table_row
+        table_cell
+  form

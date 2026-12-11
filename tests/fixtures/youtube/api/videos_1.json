@@ -1,0 +1,26 @@
+{
+  "name": "videos_1",
+  "url": "https://www.googleapis.com/youtube/v3/videos?part=snippet%4Cstatistics%4CcontentDetails&id=VID001%4CVID002%4CVID003",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:02+00:00",
+  "body": {
+    "kind": "youtube#videoListResponse",
+    "items": [
+      {
+        "id": "VID001",
+        "snippet": {"title": "샘플 영상 8", "publishedAt": "2026-09-05T10:00:00Z"},
+        "statistics": {"viewCount": "6214", "likeCount": "75", "commentCount": "29"}
+      },
+      {
+        "id": "VID002",
+        "snippet": {"title": "샘플 영상 4", "publishedAt": "2026-10-01T09:30:00Z"},
+        "statistics": {"viewCount": "985", "likeCount": "32"}
+      },
+      {
+        "id": "VID003",
+        "snippet": {"title": "샘플 영상 0", "publishedAt": "2026-11-20T08:30:00Z"},
+        "statistics": {"viewCount": "420", "likeCount": "7", "commentCount": "8"}
+      }
+    ]
+  }
+}

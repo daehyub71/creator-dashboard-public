@@ -1,0 +1,72 @@
+{
+  "id": "naver_blog",
+  "name": "네이버 블로그",
+  "category": "channel",
+  "kind": "ego",
+  "schedule": "daily",
+  "vars": {
+    "blog_id": "example_blog"
+  },
+  "login": {
+    "signs": [
+      "nid.naver.com"
+    ],
+    "method": "none"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "url": "https://blog.naver.com/{blog_id}",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "today",
+      "url": "https://blog.stat.naver.com/blog/daily/daily/cv?blogId={blog_id}",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "visit_pv",
+      "url": "https://blog.stat.naver.com/blog/visit/cv?blogId={blog_id}",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "visit",
+      "url": "https://blog.stat.naver.com/blog/visit/visit?blogId={blog_id}",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "uv",
+      "url": "https://blog.stat.naver.com/blog/visit/uv?blogId={blog_id}",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    }
+  ],
+  "options": {
+    "blog_id": "{blog_id}"
+  },
+  "extractor_version": 1
+}

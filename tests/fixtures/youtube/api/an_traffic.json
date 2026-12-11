@@ -1,0 +1,18 @@
+{
+  "name": "an_traffic",
+  "url": "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%0D%0DMINE&startDate=2026-11-10&endDate=2026-12-09&dimensions=insightTrafficSourceType&metrics=views%4CestimatedMinutesWatched",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:05+00:00",
+  "body": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {"name": "insightTrafficSourceType", "columnType": "DIMENSION", "dataType": "STRING"},
+      {"name": "views", "columnType": "METRIC", "dataType": "INTEGER"},
+      {"name": "estimatedMinutesWatched", "columnType": "METRIC", "dataType": "FLOAT"}
+    ],
+    "rows": [
+      ["SUBSCRIBER", 452, 588.0],
+      ["YT_SEARCH", 562, 815.0]
+    ]
+  }
+}

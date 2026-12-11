@@ -1,0 +1,24 @@
+{
+  "site": "adpost",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "started_at": "2026-12-10T16:23:12.709753+09:00",
+  "finished_at": "2026-12-10T16:23:19.083365+09:00",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "revenue",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "revenue.txt",
+        "snapshot": "revenue.snap.txt",
+        "download": "revenue__261210.csv"
+      },
+      "error": "",
+      "ms": 6445
+    }
+  ],
+  "api": [],
+  "extractor_version": 8
+}

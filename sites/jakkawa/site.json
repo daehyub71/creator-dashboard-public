@@ -1,0 +1,28 @@
+{
+  "id": "jakkawa",
+  "name": "작가와",
+  "category": "sales",
+  "kind": "ego",
+  "schedule": "daily",
+  "login": {
+    "signs": [
+      "login",
+      "accounts.google.com"
+    ],
+    "method": "google_button",
+    "button": "text=구글 로그인"
+  },
+  "pages": [
+    {
+      "id": "monthly",
+      "url": "https://www.jakkawa.com/monthly-sales-history",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    }
+  ],
+  "extractor_version": 1
+}

@@ -1,0 +1,742 @@
+{
+  "overview": {
+    "cards": [
+      {
+        "label": "유튜브 조회수",
+        "site": "youtube",
+        "key": "channel.youtube.views",
+        "agg": "sum_daily",
+        "format": "int"
+      },
+      {
+        "label": "인스타 팔로워",
+        "site": "instagram",
+        "key": "channel.instagram.followers",
+        "agg": "latest",
+        "format": "int"
+      },
+      {
+        "label": "위키독스 페이지뷰",
+        "site": "wikidocs",
+        "key": "channel.wikidocs.pageviews_daily",
+        "agg": "sum_daily",
+        "format": "int",
+        "dims": {
+          "book": "*"
+        }
+      },
+      {
+        "label": "블로그 조회수",
+        "site": "naver_blog",
+        "key": "channel.naver_blog.pv_daily",
+        "agg": "sum_daily",
+        "format": "int"
+      },
+      {
+        "label": "애드포스트 수입",
+        "site": "adpost",
+        "key": "sales.adpost.revenue_krw",
+        "agg": "sum_daily",
+        "format": "won",
+        "dims": {
+          "media": "*"
+        }
+      },
+      {
+        "label": "작가와 최근 달 정산",
+        "site": "jakkawa",
+        "key": "sales.jakkawa.settlement_krw",
+        "agg": "month",
+        "format": "won",
+        "dims": {
+          "book": "*"
+        }
+      },
+      {
+        "label": "부크크 저자 수익",
+        "site": "bookk",
+        "key": "sales.bookk.revenue_total",
+        "agg": "latest",
+        "format": "won"
+      }
+    ],
+    "trends": [
+      {
+        "label": "월 수입 합계",
+        "kind": "bars",
+        "agg": "monthly_sum",
+        "months": 6,
+        "sources": [
+          {
+            "site": "adpost",
+            "key": "sales.adpost.revenue_krw",
+            "dims": {
+              "media": "*"
+            }
+          },
+          {
+            "site": "jakkawa",
+            "key": "sales.jakkawa.settlement_krw",
+            "dims": {
+              "book": "*"
+            }
+          },
+          {
+            "site": "bookk",
+            "key": "sales.bookk.revenue_krw",
+            "dims": {
+              "entry": "*",
+              "book": "*",
+              "status": "*",
+              "store": "*"
+            }
+          }
+        ]
+      },
+      {
+        "label": "작가와 월 정산",
+        "site": "jakkawa",
+        "key": "sales.jakkawa.settlement_krw",
+        "agg": "month",
+        "kind": "bars",
+        "dims": {
+          "book": "*"
+        },
+        "unit": "원"
+      },
+      {
+        "label": "애드포스트 일별 수입",
+        "site": "adpost",
+        "key": "sales.adpost.revenue_krw",
+        "agg": "sum_daily",
+        "dims": {
+          "media": "*"
+        },
+        "unit": "원"
+      }
+    ],
+    "breakdowns": [
+      {
+        "label": "수입 출처",
+        "sources": [
+          {
+            "site": "adpost",
+            "key": "sales.adpost.revenue_krw",
+            "dims": {
+              "media": "*"
+            }
+          },
+          {
+            "site": "jakkawa",
+            "key": "sales.jakkawa.settlement_krw",
+            "dims": {
+              "book": "*"
+            }
+          },
+          {
+            "site": "bookk",
+            "key": "sales.bookk.revenue_krw",
+            "dims": {
+              "entry": "*",
+              "book": "*",
+              "status": "*",
+              "store": "*"
+            }
+          }
+        ],
+        "top": 5
+      }
+    ],
+    "tables": [],
+    "news": {
+      "days": 14,
+      "limit": 8,
+      "rules": [
+        {"type": "runs"},
+        {
+          "type": "new_rows",
+          "site": "bookk",
+          "key": "sales.bookk.units",
+          "dims": {"entry": "*", "book": "*", "status": "*", "store": "*"},
+          "label": "부크크 판매",
+          "name_dim": "book"
+        },
+        {
+          "type": "delta",
+          "site": "instagram",
+          "key": "channel.instagram.media_count",
+          "label": "인스타그램 게시물",
+          "unit": "개"
+        },
+        {
+          "type": "delta",
+          "site": "youtube",
+          "key": "channel.youtube.video_count",
+          "label": "유튜브 영상",
+          "unit": "개"
+        },
+        {
+          "type": "delta",
+          "site": "jakkawa",
+          "key": "sales.jakkawa.cumulative_krw",
+          "label": "작가와 누적 판매",
+          "format": "won"
+        },
+        {
+          "type": "threshold",
+          "site": "youtube",
+          "key": "channel.youtube.video_views",
+          "axis": "video",
+          "name_key": "channel.youtube.video_title",
+          "thresholds": [1000, 10000, 100000],
+          "label": "유튜브 영상 조회수"
+        }
+      ]
+    }
+  },
+  "sites": {
+    "youtube": {
+      "cards": [
+        {
+          "label": "조회수",
+          "key": "channel.youtube.views",
+          "agg": "sum_daily",
+          "format": "int"
+        },
+        {
+          "label": "구독자 순증",
+          "key": "channel.youtube.subs_net",
+          "agg": "sum_daily",
+          "format": "signed_int",
+          "delta": "abs",
+          "unit": "명"
+        },
+        {
+          "label": "평균 시청 지속",
+          "key": "channel.youtube.avg_view_duration_s",
+          "agg": "mean_daily",
+          "format": "duration"
+        },
+        {
+          "label": "48시간 조회수",
+          "key": "channel.youtube.views_48h",
+          "agg": "latest",
+          "format": "int",
+          "note": "모은 날 값"
+        }
+      ],
+      "trends": [
+        {
+          "label": "채널 추이",
+          "agg": "sum_daily",
+          "options": [
+            {"label": "조회수", "key": "channel.youtube.views", "unit": "회"},
+            {"label": "시청 시간", "key": "channel.youtube.watch_minutes", "unit": "분"},
+            {"label": "구독자 순증", "key": "channel.youtube.subs_net", "unit": "명"}
+          ]
+        }
+      ],
+      "breakdowns": [
+        {
+          "label": "유입 경로",
+          "key": "channel.youtube.traffic_views",
+          "axis": "source",
+          "agg": "latest_window",
+          "format": "int",
+          "top": 5,
+          "note": "조회수 기준",
+          "labels": {
+            "SHORTS": "쇼츠 피드",
+            "SUBSCRIBER": "구독 · 채널 페이지",
+            "YT_SEARCH": "유튜브 검색",
+            "RELATED_VIDEO": "추천 동영상",
+            "YT_OTHER_PAGE": "기타 유튜브 페이지",
+            "EXT_URL": "외부 사이트",
+            "NO_LINK_OTHER": "직접 · 알 수 없음",
+            "PLAYLIST": "재생목록",
+            "YT_CHANNEL": "채널 페이지",
+            "NOTIFICATION": "알림",
+            "END_SCREEN": "최종 화면",
+            "HASHTAGS": "해시태그",
+            "ADVERTISING": "광고",
+            "ANNOTATION": "카드 · 주석",
+            "CAMPAIGN_CARD": "캠페인 카드",
+            "SOUND_PAGE": "오디오 페이지",
+            "LIVE_REDIRECT": "라이브 연결",
+            "SHORTS_CONTENT_LINKS": "쇼츠 링크",
+            "VIDEO_REMIXES": "리믹스",
+            "IMMERSIVE_LIVE": "라이브 피드",
+            "PRODUCT_PAGE": "제품 페이지"
+          }
+        }
+      ],
+      "tables": [
+        {
+          "label": "영상별",
+          "axis": "video",
+          "axis_label": "영상",
+          "name_key": "channel.youtube.video_title",
+          "limit": 10,
+          "columns": [
+            {
+              "label": "게시일",
+              "kind": "text",
+              "key": "channel.youtube.video_published"
+            },
+            {
+              "label": "조회수",
+              "key": "channel.youtube.window_video_views",
+              "agg": "latest_window",
+              "format": "int"
+            },
+            {
+              "label": "시청 시간(분)",
+              "key": "channel.youtube.window_video_minutes",
+              "agg": "latest_window",
+              "format": "int"
+            },
+            {
+              "label": "평균 시청 %",
+              "key": "channel.youtube.window_video_avg_view_pct",
+              "agg": "latest_window",
+              "format": "pct"
+            }
+          ]
+        }
+      ]
+    },
+    "instagram": {
+      "cards": [
+        {
+          "label": "팔로워",
+          "key": "channel.instagram.followers",
+          "agg": "latest",
+          "format": "int"
+        },
+        {
+          "label": "게시물 수",
+          "key": "channel.instagram.media_count",
+          "agg": "latest",
+          "format": "int"
+        },
+        {
+          "label": "최근 게시물 조회수",
+          "key": "channel.instagram.media_views",
+          "agg": "latest",
+          "format": "int",
+          "dims": {
+            "post": "*"
+          },
+          "note": "최근 10개 합"
+        },
+        {
+          "label": "최근 게시물 좋아요",
+          "key": "channel.instagram.media_likes",
+          "agg": "latest",
+          "format": "int",
+          "dims": {
+            "post": "*"
+          },
+          "note": "최근 10개 합"
+        }
+      ],
+      "trends": [
+        {
+          "label": "계정 추이",
+          "agg": "sum_daily",
+          "options": [
+            {"label": "팔로워", "key": "channel.instagram.followers", "unit": "명"},
+            {"label": "최근 게시물 조회수", "key": "channel.instagram.media_views", "dims": {"post": "*"}, "unit": "회"}
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "게시물별",
+          "axis": "post",
+          "axis_label": "게시물",
+          "name_key": "channel.instagram.media_ref",
+          "limit": 10,
+          "columns": [
+            {
+              "label": "조회수",
+              "key": "channel.instagram.media_views",
+              "agg": "latest",
+              "format": "int"
+            },
+            {
+              "label": "좋아요",
+              "key": "channel.instagram.media_likes",
+              "agg": "latest",
+              "format": "int"
+            },
+            {
+              "label": "저장",
+              "key": "channel.instagram.media_saves",
+              "agg": "latest",
+              "format": "int"
+            }
+          ]
+        }
+      ]
+    },
+    "wikidocs": {
+      "cards": [
+        {
+          "label": "페이지뷰",
+          "key": "channel.wikidocs.pageviews_daily",
+          "agg": "sum_daily",
+          "format": "int",
+          "dims": {
+            "book": "*"
+          }
+        },
+        {
+          "label": "방문자",
+          "key": "channel.wikidocs.visitors",
+          "agg": "latest_window",
+          "format": "int",
+          "dims": {
+            "book": "*",
+            "window": "{days}d"
+          }
+        },
+        {
+          "label": "평균 체류(초)",
+          "key": "channel.wikidocs.avg_stay_sec",
+          "agg": "latest_window",
+          "across": "mean",
+          "format": "duration",
+          "dims": {
+            "book": "*",
+            "window": "{days}d"
+          }
+        },
+        {
+          "label": "평균 이탈률",
+          "key": "channel.wikidocs.bounce_pct",
+          "agg": "latest_window",
+          "across": "mean",
+          "format": "pct",
+          "dims": {
+            "book": "*",
+            "window": "{days}d"
+          }
+        }
+      ],
+      "breakdowns": [
+        {
+          "label": "유입 경로",
+          "key": "channel.wikidocs.referrer_sessions",
+          "axis": "source",
+          "agg": "latest_window",
+          "format": "int",
+          "dims": {
+            "book": "*",
+            "window": "{days}d"
+          },
+          "top": 10,
+          "note": "세션 기준"
+        },
+        {
+          "label": "인기 페이지",
+          "key": "channel.wikidocs.top_page_views",
+          "axis": "page",
+          "agg": "latest_window",
+          "format": "int",
+          "dims": {
+            "book": "*",
+            "window": "{days}d"
+          },
+          "top": 10
+        }
+      ],
+      "trends": [
+        {
+          "label": "일별 추이 (3권 합계)",
+          "agg": "sum_daily",
+          "options": [
+            {
+              "label": "페이지뷰",
+              "key": "channel.wikidocs.pageviews_daily",
+              "dims": {
+                "book": "*"
+              },
+              "unit": "회"
+            },
+            {
+              "label": "방문자",
+              "key": "channel.wikidocs.visitors_daily",
+              "dims": {
+                "book": "*"
+              },
+              "unit": "명"
+            }
+          ]
+        }
+      ]
+    },
+    "naver_blog": {
+      "cards": [
+        {
+          "label": "조회수",
+          "key": "channel.naver_blog.pv_daily",
+          "agg": "sum_daily",
+          "format": "int"
+        },
+        {
+          "label": "방문 횟수",
+          "key": "channel.naver_blog.visits",
+          "agg": "sum_daily",
+          "format": "int"
+        },
+        {
+          "label": "순방문자",
+          "key": "channel.naver_blog.uv",
+          "agg": "sum_daily",
+          "format": "int"
+        },
+        {
+          "label": "공감",
+          "key": "channel.naver_blog.likes",
+          "agg": "latest",
+          "format": "int"
+        },
+        {
+          "label": "AI 브리핑 인용(누적)",
+          "key": "channel.naver_blog.ai_citations",
+          "agg": "latest",
+          "format": "int"
+        }
+      ],
+      "trends": [
+        {
+          "label": "방문 추이",
+          "agg": "sum_daily",
+          "options": [
+            {
+              "label": "조회수",
+              "key": "channel.naver_blog.pv_daily",
+              "unit": "회"
+            },
+            {
+              "label": "방문 횟수",
+              "key": "channel.naver_blog.visits",
+              "unit": "회"
+            },
+            {
+              "label": "순방문자",
+              "key": "channel.naver_blog.uv",
+              "unit": "명"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "게시물 조회수 순위",
+          "axis": "title",
+          "axis_label": "게시물",
+          "limit": 10,
+          "columns": [
+            {
+              "label": "조회수",
+              "key": "channel.naver_blog.post_pv",
+              "agg": "latest",
+              "format": "int",
+              "dims": {
+                "rank": "*"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "adpost": {
+      "cards": [
+        {
+          "label": "수입",
+          "key": "sales.adpost.revenue_krw",
+          "agg": "sum_daily",
+          "format": "won",
+          "dims": {
+            "media": "*"
+          }
+        },
+        {
+          "label": "노출",
+          "key": "sales.adpost.impressions",
+          "agg": "sum_daily",
+          "format": "int",
+          "dims": {
+            "media": "*"
+          }
+        },
+        {
+          "label": "클릭",
+          "key": "sales.adpost.clicks",
+          "agg": "sum_daily",
+          "format": "int",
+          "dims": {
+            "media": "*"
+          }
+        }
+      ],
+      "trends": [
+        {
+          "label": "수입 · 광고 추이",
+          "agg": "sum_daily",
+          "options": [
+            {"label": "수입", "key": "sales.adpost.revenue_krw", "dims": {"media": "*"}, "unit": "원"},
+            {"label": "노출", "key": "sales.adpost.impressions", "dims": {"media": "*"}, "unit": "회"},
+            {"label": "클릭", "key": "sales.adpost.clicks", "dims": {"media": "*"}, "unit": "회"}
+          ]
+        }
+      ]
+    },
+    "jakkawa": {
+      "cards": [
+        {
+          "label": "최근 달 판매",
+          "key": "sales.jakkawa.sales_krw",
+          "agg": "month",
+          "format": "won",
+          "dims": {
+            "book": "*"
+          }
+        },
+        {
+          "label": "최근 달 정산",
+          "key": "sales.jakkawa.settlement_krw",
+          "agg": "month",
+          "format": "won",
+          "dims": {
+            "book": "*"
+          }
+        },
+        {
+          "label": "누적 정산",
+          "key": "sales.jakkawa.cumulative_krw",
+          "agg": "latest",
+          "format": "won"
+        },
+        {
+          "label": "누적 기부",
+          "key": "sales.jakkawa.donation_krw",
+          "agg": "latest",
+          "format": "won"
+        }
+      ],
+      "trends": [
+        {
+          "label": "월 추이",
+          "agg": "month",
+          "kind": "bars",
+          "options": [
+            {"label": "정산", "key": "sales.jakkawa.settlement_krw", "dims": {"book": "*"}, "unit": "원"},
+            {"label": "판매액", "key": "sales.jakkawa.sales_krw", "dims": {"book": "*"}, "unit": "원"},
+            {"label": "판매 부수", "key": "sales.jakkawa.units", "dims": {"book": "*", "store": "*"}, "unit": "부"}
+          ]
+        }
+      ],
+      "breakdowns": [
+        {
+          "label": "서점별 판매",
+          "key": "sales.jakkawa.store_sales_krw",
+          "axis": "store",
+          "agg": "month",
+          "format": "won",
+          "dims": {
+            "book": "*"
+          },
+          "top": 9,
+          "note": "최근 달"
+        }
+      ],
+      "tables": [
+        {
+          "label": "책별 정산",
+          "axis": "book",
+          "axis_label": "도서",
+          "limit": 10,
+          "columns": [
+            {
+              "label": "판매",
+              "key": "sales.jakkawa.sales_krw",
+              "agg": "month",
+              "format": "won"
+            },
+            {
+              "label": "정산",
+              "key": "sales.jakkawa.settlement_krw",
+              "agg": "month",
+              "format": "won"
+            }
+          ]
+        }
+      ]
+    },
+    "bookk": {
+      "cards": [
+        {
+          "label": "저자 수익",
+          "key": "sales.bookk.revenue_total",
+          "agg": "latest",
+          "format": "won"
+        },
+        {
+          "label": "기간 수익",
+          "key": "sales.bookk.revenue_krw",
+          "agg": "sum_daily",
+          "format": "won",
+          "dims": {
+            "entry": "*",
+            "book": "*",
+            "status": "*",
+            "store": "*"
+          },
+          "empty": "zero"
+        },
+        {
+          "label": "기간 판매 건수",
+          "key": "sales.bookk.units",
+          "agg": "sum_daily",
+          "format": "int",
+          "dims": {
+            "entry": "*",
+            "book": "*",
+            "status": "*",
+            "store": "*"
+          },
+          "empty": "zero"
+        }
+      ],
+      "trends": [
+        {
+          "label": "월 추이",
+          "agg": "month",
+          "kind": "bars",
+          "options": [
+            {"label": "수익", "key": "sales.bookk.revenue_krw", "dims": {"entry": "*", "book": "*", "status": "*", "store": "*"}, "unit": "원"},
+            {"label": "판매 부수", "key": "sales.bookk.units", "dims": {"entry": "*", "book": "*", "status": "*", "store": "*"}, "unit": "부"}
+          ]
+        }
+      ],
+      "breakdowns": [
+        {
+          "label": "도서별 수익",
+          "key": "sales.bookk.revenue_krw",
+          "axis": "book",
+          "agg": "sum_daily",
+          "format": "won",
+          "dims": {
+            "entry": "*",
+            "status": "*",
+            "store": "*"
+          },
+          "top": 5
+        }
+      ]
+    }
+  }
+}

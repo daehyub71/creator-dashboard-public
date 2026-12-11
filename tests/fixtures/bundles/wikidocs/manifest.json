@@ -1,0 +1,45 @@
+{
+  "site": "wikidocs",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "started_at": "2026-12-10T16:12:22.395568+09:00",
+  "finished_at": "2026-12-10T16:12:40.082741+09:00",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "book_10001",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "book_10001.txt",
+        "snapshot": "book_10001.snap.txt"
+      },
+      "error": "",
+      "ms": 4531
+    },
+    {
+      "id": "book_10002",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "book_10002.txt",
+        "snapshot": "book_10002.snap.txt"
+      },
+      "error": "",
+      "ms": 2809
+    },
+    {
+      "id": "book_10003",
+      "status": "ok",
+      "final_url": "",
+      "files": {
+        "text": "book_10003.txt",
+        "snapshot": "book_10003.snap.txt"
+      },
+      "error": "",
+      "ms": 6979
+    }
+  ],
+  "api": [],
+  "extractor_version": 8
+}

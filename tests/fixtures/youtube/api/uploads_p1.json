@@ -1,0 +1,14 @@
+{
+  "name": "uploads_p1",
+  "url": "https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=35&playlistId=UU001",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:01+00:00",
+  "body": {
+    "kind": "youtube#playlistItemListResponse",
+    "items": [
+      {"contentDetails": {"videoId": "VID001"}},
+      {"contentDetails": {"videoId": "VID002"}},
+      {"contentDetails": {"videoId": "VID003"}}
+    ]
+  }
+}

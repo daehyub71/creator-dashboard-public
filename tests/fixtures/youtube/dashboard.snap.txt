@@ -1,0 +1,443 @@
+[p9 "채널 대시보드 - YouTube Studio" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "채널 대시보드 - YouTube Studio"]
+root
+  container
+    text "채널 대시보드"
+    container
+      container
+        button "메뉴 [글 367]" [ref=4, loc=role:button[name="메뉴 [글 367]"]]
+          svg_root
+        anchor "YouTube 스튜디오 대시보드" [ref=4, loc=role:link[name="YouTube 스튜디오 대시보드"], url=https://studio.youtube.com/channel/REDACTED]
+          image
+        button "[글 368]" [ref=8, loc=css:button[aria-label="[글 368]"]]
+          text "[글 368]"
+        container [ref=7]
+          svg_root
+          form
+            textbox [ref=7, loc=css:input[placeholder="[글 320] 채널 [글 201]"]]
+              text "[글 320] 채널 [글 201]"
+        container
+          container
+            button "[글 16]" [ref=4, loc=role:button[name="[글 16]"]]
+              svg_root
+            button "알림" [ref=4, loc=role:button[name="알림"]]
+              svg_root
+          container
+            svg_root
+            button [ref=2, loc=role:button[name="YouTube [글 369]"]]
+              svg_root
+              text "YouTube [글 369]"
+              svg_root
+          container [ref=4]
+            button "[글 370]" [ref=53, loc=css:button[aria-label="[글 370]"]]
+              svg_root
+              text "[글 370]"
+          container "계정"
+            button "Account" [ref=57, loc=css:button[aria-label="Account"]]
+              image
+      container
+        navigation [ref=56]
+          container
+            container [ref=45]
+            image
+            container
+              text "[글 320] 채널"
+              text "REDACTED"
+          menu
+            list_item
+              menuitem [ref=38, loc=role:menuitem[name="대시보드"], url=https://studio.youtube.com/channel/REDACTED]
+                container [ref=86]
+                  svg_root
+                  text "대시보드"
+            list_item
+              menuitem [ref=13, loc=href:/channel/REDACTED/videos/upload, url=https://studio.youtube.com/channel/REDACTED/videos/upload]
+                container [ref=28]
+                  svg_root
+                  text "콘텐츠"
+            list_item
+              menuitem [ref=13, loc=href:/channel/REDACTED/analytics/hub_overview, url=https://studio.youtube.com/channel/REDACTED/analytics/hub_overview]
+                container [ref=27]
+                  svg_root
+                  text "인사이트"
+            list_item
+              menuitem [ref=68, loc=href:/channel/REDACTED/comments/inbox, url=https://studio.youtube.com/channel/REDACTED/comments/inbox]
+                container [ref=58]
+                  svg_root
+                  text "[글 50]"
+            list_item
+              menuitem [ref=25, loc=href:/channel/REDACTED/translations, url=https://studio.youtube.com/channel/REDACTED/translations]
+                container [ref=67]
+                  svg_root
+                  text "[글 371]"
+            list_item
+              menuitem [ref=36, loc=href:/channel/REDACTED/copyright, url=https://studio.youtube.com/channel/REDACTED/copyright]
+                container [ref=50]
+                  svg_root
+                  text "콘텐츠 [글 372]"
+            list_item
+              menuitem [ref=86, loc=href:/channel/REDACTED/monetization/overview, url=https://studio.youtube.com/channel/REDACTED/monetization/overview]
+                container [ref=86]
+                  svg_root
+                  text "수익 [글 373]"
+            list_item
+              menuitem [ref=21, loc=href:/channel/REDACTED/editing/profile, url=https://studio.youtube.com/channel/REDACTED/editing/profile]
+                container [ref=47]
+                  svg_root
+                  text "[글 374]"
+            list_item
+              menuitem [ref=52, loc=href:/channel/REDACTED/creator_music, url=https://studio.youtube.com/channel/REDACTED/creator_music]
+                container [ref=29]
+                  svg_root
+                  text "[글 375]"
+          unordered_list
+            list_item
+              button [ref=98, loc=role:button[name="설정"]]
+                svg_root
+                text "설정"
+            list_item
+              container [ref=18]
+                button [ref=58, loc=role:button[name="[글 376]"]]
+                  svg_root
+                  text "[글 376]"
+        container [ref=75]
+          container
+            heading
+              text "채널 대시보드"
+            container
+              anchor [ref=94]
+                button "동영상 [글 393]" [ref=35, loc=role:button[name="동영상 [글 393]"]]
+                  svg_root
+              anchor [ref=57, loc=href:/channel/REDACTED/livestreaming, url=https://studio.youtube.com/channel/REDACTED/livestreaming]
+                button "[글 394]" [ref=75, loc=role:button[name="[글 394]"]]
+                  svg_root
+              anchor [ref=22, url=https://www.youtube.com/channel/REDACTED/posts?show_create_dialog=3]
+                button "게시물 작성" [ref=29]
+                  svg_root
+          container
+            container
+              container
+                container
+                  heading "[글 395] Shorts 동영상 [글 396]"
+                    text "[글 395] Shorts 동영상 [글 396]"
+                  container
+                    image
+                    heading
+                      text "샘플 제목 1"
+                  container
+                    container
+                      container
+                        svg_root
+                        text "73"
+                      container
+                        svg_root
+                        text "8"
+                      container
+                        svg_root
+                        text "3"
+                    button "[글 367]" [ref=71, loc=role:button[name="[글 367]"]]
+                      svg_root
+                  group
+                    text "처음 35시간 86분"
+                    container
+                      container
+                        text "조회수 [글 234]"
+                        gridcell [ref=35]
+                          text "8/65"
+                          container "샘플 제목 2"
+                            svg_root
+                      button [ref=43]
+                        text "조회수"
+                        container
+                          text "11"
+                          container "[글 397]: 317~756"
+                            svg_root
+                      button [ref=54]
+                        text "평균 [글 398]"
+                        container
+                          text "84.1%"
+                          container "[글 397]: 67.7%~69.2%"
+                            svg_root
+                      button [ref=11]
+                        text "좋아요"
+                        container
+                          text "7"
+                          container "[글 397]: 7~2"
+                            svg_root
+                  container
+                    container [ref=37]
+                      button "이 [글 399] 정보 [글 400]" [ref=75, loc=css:button[aria-label="이 [글 399] 정보 [글 400]"]]
+                        svg_root
+                        text "이 [글 399] 정보 [글 400]"
+                    anchor [ref=80, url=https://studio.youtube.com/video/FAKEVID0025/analytics/tab-overview/period-default]
+                      container [ref=95]
+                        button "동영상 [글 401] 이동" [ref=27, loc=css:button[aria-label="동영상 [글 401] 이동"]]
+                          svg_root
+                    anchor [ref=93, loc=href:/video/FAKEVID0026/comments/inbox, url=https://studio.youtube.com/video/FAKEVID0026/comments/inbox]
+                      container [ref=68]
+                        button "댓글 보기(4)" [ref=94, loc=css:button[aria-label="댓글 보기(4)"]]
+                          svg_root
+                container
+                  text "[글 402] 동영상"
+                  unordered_list
+                    list_item
+                      anchor "샘플 제목 3" [ref=35, url=https://studio.youtube.com/video/FAKEVID0027/edit]
+                        image
+                      container
+                        heading
+                          text "샘플 제목 4"
+                        container
+                          container
+                            svg_root
+                            text "333"
+                          container
+                            svg_root
+                            text "0"
+                          container
+                            svg_root
+                            text "8"
+                    list_item
+                      anchor "샘플 제목 5" [ref=19, url=https://studio.youtube.com/video/FAKEVID0028/edit]
+                        image
+                      container
+                        heading
+                          text "샘플 제목 6"
+                        container
+                          container
+                            svg_root
+                            text "14"
+                          container
+                            svg_root
+                            text "4"
+                          container
+                            svg_root
+                            text "4"
+                    list_item
+                      anchor "샘플 제목 7" [ref=57, url=https://studio.youtube.com/video/FAKEVID0029/edit]
+                        image
+                      container
+                        heading
+                          text "샘플 제목 8"
+                        container
+                          container
+                            svg_root
+                            text "98"
+                          container
+                            svg_root
+                            text "7"
+                          container
+                            svg_root
+                            text "3"
+                    list_item
+                      container
+                        anchor "샘플 영상 8" [ref=73, url=https://studio.youtube.com/video/FAKEVID0030/edit]
+                          image
+                        container
+                          heading
+                            text "샘플 영상 8"
+                          container
+                            container
+                              svg_root
+                              text "276"
+                            container
+                              svg_root
+                              text "7"
+                            container
+                              svg_root
+                              text "6"
+                      anchor [ref=69, loc=href:/channel/REDACTED/videos, url=https://studio.youtube.com/channel/REDACTED/videos]
+                        container [ref=69]
+                          button "[글 403] 이동" [ref=47, loc=css:button[aria-label="[글 403] 이동"]]
+                            text "[글 403] 이동"
+                unordered_list
+                  list_item
+                    image
+                    paragraph
+                      text "샘플 제목 9"
+                    anchor [ref=90, loc=href:https://www.youtube.com/my_community?pdc=OAk%843D, url=https://www.youtube.com/my_community?pdc=OAk%175D]
+                      container [ref=35]
+                        button "게시물 작성" [ref=35, loc=css:button[aria-label="게시물 작성"]]
+                          text "게시물 작성"
+              container
+                container
+                  heading
+                    text "채널 [글 230]"
+                  container
+                    text "[글 404] 구독자 수"
+                    text "392"
+                    container
+                      text "지난 28일 동안"
+                      text "69 [글 385]"
+                  anchor [ref=53, loc=role:link[name="[글 229] 집계 보기"], url=https://studio.youtube.com/channel/REDACTED/explore?entity_type=CHANNEL&entity_id=REDACTED&time_period=4_weeks&explore_type=SUBSCRIBERS]
+                    container [ref=75]
+                      button "[글 229] 집계 보기" [ref=11, loc=css:button[aria-label="[글 229] 집계 보기"]]
+                        text "[글 229] 집계 보기"
+                  container
+                    text "요약"
+                    text "지난 28일"
+                  table
+                    table_row
+                      table_cell
+                        text "조회수"
+                      table_cell
+                        text "5.4만"
+                      table_cell
+                        svg_root
+                    table_row
+                      table_cell
+                        text "시청 시간(단위: 시간)"
+                      table_cell
+                        text "697.0"
+                      table_cell
+                        text "—"
+                  anchor [ref=28, loc=href:/channel/REDACTED/analytics/tab-overview/period-default, url=https://studio.youtube.com/channel/REDACTED/analytics/tab-overview/period-default]
+                    container [ref=32]
+                      button "채널 [글 401] 이동" [ref=23, loc=css:button[aria-label="채널 [글 401] 이동"]]
+                        text "채널 [글 401] 이동"
+                  container
+                    text "인기 콘텐츠"
+                    container
+                      text "지난 73시간"
+                      text "· 조회수"
+                  table
+                    table_row
+                      table_cell
+                        anchor [ref=86, url=https://studio.youtube.com/video/FAKEVID0031/analytics/tab-overview/period-default]
+                          text "샘플 제목 10"
+                      table_cell
+                        anchor [ref=37, loc=role:link[name="2.7천"], url=https://studio.youtube.com/video/FAKEVID0032/analytics/tab-overview/period-default]
+                          text "7.2천"
+                    table_row
+                      table_cell
+                        anchor [ref=71, url=https://studio.youtube.com/video/FAKEVID0033/analytics/tab-overview/period-default]
+                          text "샘플 제목 11"
+                      table_cell
+                        anchor [ref=27, loc=role:link[name="9.7천"], url=https://studio.youtube.com/video/FAKEVID0034/analytics/tab-overview/period-default]
+                          text "3.2천"
+                    table_row
+                      table_cell
+                        anchor [ref=52, url=https://studio.youtube.com/video/FAKEVID0035/analytics/tab-overview/period-default]
+                          text "샘플 제목 12"
+                      table_cell
+                        anchor [ref=32, loc=role:link[name="6천"], url=https://studio.youtube.com/video/FAKEVID0036/analytics/tab-overview/period-default]
+                          text "4천"
+                  anchor [ref=90, loc=role:link[name="[글 229] 데이터 보기"], url=https://studio.youtube.com/channel/REDACTED/explore?entity_type=CHANNEL&entity_id=REDACTED&time_period=8_weeks&explore_type=LATEST_ACTIVITY]
+                    container [ref=82]
+                      button "[글 229] 데이터 보기" [ref=14, loc=css:button[aria-label="[글 229] 데이터 보기"]]
+                        text "[글 229] 데이터 보기"
+                unordered_list
+                  list_item
+                    heading
+                      text "댓글"
+                  list_item
+                    container
+                      image
+                      container
+                        container
+                          text "@REDACTED"
+                          text "•"
+                          text "7개월 전"
+                        샘플 제목 15
+                    image
+                  list_item
+                    container
+                      container
+                        image
+                        container
+                          container
+                            text "@example_2"
+                            text "•"
+                            text "0개월 전"
+                          text "REDACTED"
+                      image
+                  list_item
+                    container
+                      container
+                        image
+                        container
+                          container
+                            text "@REDACTED"
+                            image "[글 405] 기간(6개월)" [ref=98]
+                            text "•"
+                            text "8개월 전"
+                          container
+                            text "샘플 제목 16"
+                            text "샘플 댓글 8"
+                            text "샘플 댓글 4"
+                            text "샘플 제목 17"
+                            text "샘플 제목 18"
+                            text "샘플 댓글 0"
+                            text "샘플 댓글 4"
+                            text "샘플 댓글 4"
+                            text "샘플 댓글 7"
+                      image
+                  list_item
+                    anchor [ref=57, loc=role:link[name="더보기"], url=https://studio.youtube.com/channel/REDACTED/comments/inbox?filter=%3B%4B%22name%42%4A%22ENGAGED_STATUS%10%3C%35value%52%4A%3B%21COMMENT_CATEGORY_NOT_ENGAGED%82%8D%4D%8C%7B%97isPinned%86%7Atrue%4C%32name%57%7A%14SORT_BY%67%7C%67value%58%6A%11SORT_BY_MOST_RELEVANT%16%6D%4D]
+                      container [ref=20]
+                        button "더보기" [ref=53, loc=css:button[aria-label="더보기"]]
+                          text "더보기"
+                container
+                  heading
+                    text "최근 구독자 수"
+                  text "지난 90일"
+                  container
+                    unordered_list
+                      list_item
+                        anchor [ref=45, loc=href:https://www.youtube.com/channel/UCfakeSubscriber01/, url=https://www.youtube.com/channel/UCfakeSubscriber02/]
+                          image
+                          container
+                            text "[구독자 1]"
+                            text "구독자 6.4[글 406]"
+                      list_item
+                        anchor [ref=69, loc=href:https://www.youtube.com/channel/UCfakeSubscriber03/, url=https://www.youtube.com/channel/UCfakeSubscriber04/]
+                          image
+                          container
+                            text "[구독자 2]"
+                            text "구독자 86명"
+                      list_item
+                        anchor [ref=70, loc=href:https://www.youtube.com/channel/UCfakeSubscriber05/, url=https://www.youtube.com/channel/UCfakeSubscriber06/]
+                          image
+                          container
+                            text "[구독자 3]"
+                            text "구독자 2명"
+                    container [ref=59]
+                      button "모두 보기" [ref=58, loc=css:button[aria-label="모두 보기"]]
+                        text "모두 보기"
+              container
+                container
+                  heading
+                    text "[글 407]"
+                  container
+                    heading
+                      text "[글 408] Shorts [글 409]"
+                    container
+                      anchor [ref=47]
+                        image
+                      text "샘플 제목 19"
+                    container
+                      anchor [ref=47]
+                        container [ref=16]
+                          button "Shorts 동영상 [글 370]" [ref=53, loc=css:button[aria-label="Shorts 동영상 [글 370]"]]
+                            text "Shorts 동영상 [글 370]"
+                      button "닫기" [ref=95, loc=role:button[name="닫기"]]
+                        svg_root
+                container
+                  heading
+                    text "[글 410]"
+                  container
+                    anchor "TV [글 411]" [ref=27, loc=css:a[aria-label="TV [글 411]"], url=https://support.google.com/s/community/forum/128023/thread/733098249]
+                      image
+                    heading
+                      text "TV [글 411]"
+                    container
+                      text "샘플 제목 20"
+                      anchor [ref=43]
+                        container [ref=19]
+                          button "[글 412]" [ref=54, loc=css:button[aria-label="[글 412]"]]
+                            text "[글 412]"
+            anchor [ref=73, loc=href:https://www.youtube.com/t/terms, url=https://www.youtube.com/t/terms]
+              text "[글 34]"
+            anchor [ref=16, loc=href:https://policies.google.com/privacy?hl=ko, url=https://policies.google.com/privacy?hl=ko]
+              text "[글 35]"
+            anchor [ref=996, loc=href:https://www.youtube.com/yt/policyandsafety/, url=https://www.youtube.com/yt/policyandsafety/]
+              text "[글 301] 및 [글 413]"
+  svg_root
+  container [ref=901]

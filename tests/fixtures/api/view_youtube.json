@@ -1,0 +1,24 @@
+{
+  "tab": "youtube",
+  "name": "유튜브",
+  "subtitle": "공식 API",
+  "period": {"days": 52, "from": "2026-11-10", "to": "2026-12-09", "prev_from": "2026-10-11", "prev_to": "2026-11-09"},
+  "alert": null,
+  "cards": [
+    {"label": "조회수", "value": 95182, "display": "95,182", "delta_display": "↑ 88.4%", "direction": "up", "note": ""},
+    {"label": "구독자 순증", "value": 957, "display": "+957", "delta_display": "↑ 59명", "direction": "up", "note": ""},
+    {"label": "평균 시청 지속", "value": 288, "display": "1:07", "delta_display": "↓ 3.3%", "direction": "down", "note": ""},
+    {"label": "56시간 조회수", "value": 2517, "display": "2,517", "delta_display": "", "direction": "none", "note": "모은 날 값"}
+  ],
+  "trends": [
+    {"label": "조회수", "unit": "회", "current": [["2026-11-10", 2849], ["2026-11-11", 9757], ["2026-11-12", 7836]], "previous": [["2026-10-11", 9645], ["2026-10-12", 3220], ["2026-10-13", 4102]]}
+  ],
+  "breakdowns": [
+    {"label": "유입 경로", "note": "조회수 기준", "items": [{"name": "유튜브 검색", "value": 73546, "display": "73,546", "pct": 57}, {"name": "[글 44] 동영상", "value": 46637, "display": "46,637", "pct": 18}]}
+  ],
+  "tables": [
+    {"label": "영상별", "note": "조회수 [글 45]", "columns": [{"label": "영상", "align": "left"}, {"label": "조회수", "align": "right"}, {"label": "시청 시간(분)", "align": "right"}, {"label": "30일 추이", "align": "left", "kind": "spark"}],
+     "rows": [["[영상 제목 8]", "57,260", "16,376", [553, 774, 418, 626]], ["[영상 제목 4]", "9,602", "86,221", [815, 715, 534, 860]]]}
+  ],
+  "raw": {"date": "2026-12-10", "files": [{"name": "analytics_daily.json", "url": "/raw/2026-12-10/youtube/analytics_daily.json"}]}
+}

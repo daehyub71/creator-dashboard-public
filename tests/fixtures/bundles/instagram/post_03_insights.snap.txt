@@ -1,0 +1,127 @@
+[p9 "Instagram" | space "creator-dashboard instagram 2229052111462160769"(50): 4 managed, 7 untracked — p7* "Instagram"]
+root
+  container
+    container
+      button [ref=768]
+        image "닫기"
+      container
+        container
+          button [ref=133]
+            image "좋아요"
+          button [ref=685, loc=role:button[name="27"]]
+            text "26"
+        button [ref=398]
+          image "댓글"
+          text "4"
+        button [ref=727]
+          샘플 [글 132] 문장 36
+        button [ref=203]
+          button [ref=716]
+            image "저장"
+        button [ref=269]
+          샘플 [글 132] 문장 54
+      container
+        video
+        group "Video player"
+          slider "Change Position" [ref=549, loc=role:slider[name="Change Position"]]
+          text "9:14"
+          button "[글 141]" [ref=449, loc=role:button[name="[글 141]"]]
+            샘플 [글 132] 문장 0
+          button [ref=562]
+            샘플 [글 132] 문장 3
+    container [ref=534]
+      container
+        container
+          heading
+            text "조회수"
+          button [ref=407]
+            image "정보"
+        container
+          container
+            text "조회수"
+            text "4583"
+          container
+            text "팔로워"
+            text "5.0%"
+            샘플 [글 132] 문장 4
+            text "34.5%"
+          container
+            샘플 [글 132] 문장 29
+            text "4807"
+      container
+        container
+          heading
+            text "반응"
+          button [ref=217]
+            image "정보"
+        container
+          container
+            text "반응"
+            text "44"
+          container
+            text "팔로워"
+            text "89.6%"
+            샘플 [글 132] 문장 4
+            text "82.0%"
+        container
+          container
+            샘플 [글 132] 문장 71
+            text "13"
+          container
+            container
+              샘플 [글 132] 문장 4
+              text "좋아요"
+            text "10"
+          container
+            container
+              샘플 [글 132] 문장 11
+              text "댓글"
+            text "7"
+          container
+            container
+              샘플 [글 132] 문장 80
+              text "저장"
+            text "3"
+          container
+            container
+              샘플 [글 132] 문장 4
+              text "공유"
+            text "6"
+        container
+          샘플 [글 132] 문장 11
+          text "76"
+      container
+        container
+          heading
+            text "프로필"
+          button [ref=813]
+            image "정보"
+        container
+          container
+            샘플 [글 132] 문장 37
+            text "4"
+          container
+            text "팔로우"
+            text "4"
+      container
+        container
+          heading
+            text "Facebook"
+          button [ref=836]
+            image "정보"
+        container
+          container
+            text "조회수"
+            text "616"
+          container
+            text "[글 145]"
+            text "7"
+          text "댓글"
+          text "4"
+      heading
+        text "[글 142]"
+      link [ref=469, url=https://www.instagram.com/example_account_3/media/7318100059163038843/#]
+        샘플 [글 132] 문장 7
+        샘플 [글 132] 문장 2
+  button "[글 140]" [ref=833, loc=role:button[name="[글 140]"]]
+    image "[글 140]"

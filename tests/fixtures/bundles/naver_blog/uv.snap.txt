@@ -1,0 +1,273 @@
+[p9 "통계 : 네이버 블로그" | space "creator-dashboard naver_blog 2363432283192444339"(50): 4 managed, 7 untracked — p7* "통계 : 네이버 블로그"]
+root
+  container
+    container
+      heading
+        text "[글 291]"
+      anchor [ref=792, loc=role:link[name="[글 16]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+        text "[글 16]"
+    container
+      anchor [ref=487, loc=role:link[name="이전 기간 조회"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+        text "이전 기간 조회"
+      container
+        text "2026.12.09."
+        button [ref=311, loc=role:button[name="[글 228]"]]
+          text "[글 228]"
+      text "다음 기간 없음"
+    menu
+      list_item
+        menuitemradio [ref=950, loc=role:menuitemradio[name="[글 23]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+          text "[글 23]"
+      list_item
+        menuitemradio [ref=187, loc=role:menuitemradio[name="[글 292]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+          text "[글 292]"
+      list_item
+        menuitemradio [ref=576, loc=role:menuitemradio[name="[글 24]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+          text "[글 24]"
+  container
+    text "2026.12.09. 기준"
+    container
+      text "299"
+      text "명"
+  container
+    unordered_list
+      list_item
+        radio [ref=715]
+        text "전체"
+      list_item
+        radio [ref=485]
+        text "피이웃"
+      list_item
+        radio [ref=346]
+        text "서로이웃"
+      list_item
+        radio [ref=687]
+        text "기타"
+        anchor [ref=322, loc=role:link[name="정보"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+          text "정보"
+    container
+      svg_root "358 358"
+        text "168"
+        text "552"
+      text "715"
+      text "925"
+      table
+        table_row
+          table_cell
+            text "25일"
+            text "11월"
+          table_cell
+            text "26일"
+          table_cell
+            text "27일"
+          table_cell
+            text "28일"
+          table_cell
+            text "29일"
+          table_cell
+            text "30일"
+          table_cell
+            text "1일"
+            text "12월"
+          table_cell
+            text "2일"
+          table_cell
+            text "3일"
+          table_cell
+            text "4일"
+          table_cell
+            text "5일"
+          table_cell
+            text "6일"
+          table_cell
+            text "7일"
+          table_cell
+            text "8일"
+          table_cell
+            text "9일"
+    container
+      table
+        text "조회수 목록"
+        table_row
+          table_cell
+            text "날짜"
+          table_cell
+            text "전체"
+          table_cell
+            text "피이웃"
+          table_cell
+            text "서로이웃"
+          table_cell
+            text "기타"
+        table_row
+          table_cell
+            text "2026.12.09. (수)"
+          table_cell
+            text "358"
+          table_cell
+            text "0"
+          table_cell
+            text "81"
+          table_cell
+            text "863"
+        table_row
+          table_cell
+            text "2026.12.08. (화)"
+          table_cell
+            text "647"
+          table_cell
+            text "7"
+          table_cell
+            text "6"
+          table_cell
+            text "877"
+        table_row
+          table_cell
+            text "2026.12.07. (월)"
+          table_cell
+            text "131"
+          table_cell
+            text "6"
+          table_cell
+            text "7"
+          table_cell
+            text "933"
+        table_row
+          table_cell
+            text "2026.12.06. (일)"
+          table_cell
+            text "497"
+          table_cell
+            text "6"
+          table_cell
+            text "52"
+          table_cell
+            text "991"
+        table_row
+          table_cell
+            text "2026.12.05. (토)"
+          table_cell
+            text "237"
+          table_cell
+            text "4"
+          table_cell
+            text "13"
+          table_cell
+            text "654"
+        table_row
+          table_cell
+            text "2026.12.04. (금)"
+          table_cell
+            text "905"
+          table_cell
+            text "7"
+          table_cell
+            text "4"
+          table_cell
+            text "541"
+        table_row
+          table_cell
+            text "2026.12.03. (목)"
+          table_cell
+            text "768"
+          table_cell
+            text "2"
+          table_cell
+            text "7"
+          table_cell
+            text "911"
+        table_row
+          table_cell
+            text "2026.12.02. (수)"
+          table_cell
+            text "729"
+          table_cell
+            text "8"
+          table_cell
+            text "8"
+          table_cell
+            text "732"
+        table_row
+          table_cell
+            text "2026.12.01. (화)"
+          table_cell
+            text "839"
+          table_cell
+            text "6"
+          table_cell
+            text "6"
+          table_cell
+            text "843"
+        table_row
+          table_cell
+            text "2026.11.30. (월)"
+          table_cell
+            text "679"
+          table_cell
+            text "4"
+          table_cell
+            text "4"
+          table_cell
+            text "756"
+        table_row
+          table_cell
+            text "2026.11.29. (일)"
+          table_cell
+            text "452"
+          table_cell
+            text "7"
+          table_cell
+            text "14"
+          table_cell
+            text "441"
+        table_row
+          table_cell
+            text "2026.11.28. (토)"
+          table_cell
+            text "296"
+          table_cell
+            text "4"
+          table_cell
+            text "16"
+          table_cell
+            text "763"
+        table_row
+          table_cell
+            text "2026.11.27. (금)"
+          table_cell
+            text "521"
+          table_cell
+            text "4"
+          table_cell
+            text "8"
+          table_cell
+            text "522"
+        table_row
+          table_cell
+            text "2026.11.26. (목)"
+          table_cell
+            text "203"
+          table_cell
+            text "6"
+          table_cell
+            text "7"
+          table_cell
+            text "253"
+        table_row
+          table_cell
+            text "2026.11.25. (수)"
+          table_cell
+            text "174"
+          table_cell
+            text "6"
+          table_cell
+            text "4"
+          table_cell
+            text "491"
+      text "단위 : 명"
+      container
+        text "문의"
+        paragraph
+          text "[글 293]?"
+        anchor [ref=544, loc=role:link[name="[글 94]"], url=https://blog.stat.naver.com/blog/visit/uv?blogId=REDACTED#]
+          text "[글 94]"

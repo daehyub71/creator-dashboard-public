@@ -1,0 +1,160 @@
+[p9 "Instagram" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "Instagram"]
+root
+  container
+    container
+      container [ref=4319]
+        link [ref=1498, url=https://www.instagram.com/]
+          image "Instagram"
+        container
+          link [ref=2001, url=https://www.instagram.com/]
+            image "[글 153]"
+          link [ref=2002, loc=href:/reels/, url=https://www.instagram.com/reels/]
+            image "[글 143]"
+          link [ref=2003, loc=href:/direct/inbox/, url=https://www.instagram.com/direct/inbox/]
+            image "[글 140]"
+          link [ref=2004, loc=href:/explore/, url=https://www.instagram.com/explore/]
+            image "검색"
+          link [ref=2005, url=https://www.instagram.com/REDACTED/reel/FAKEOGaiFVx/#]
+            image "알림"
+          link [ref=2006, url=https://www.instagram.com/REDACTED/reel/FAKEtchEsDS/#]
+            image "[글 175] 게시물"
+          link [ref=2007, url=https://www.instagram.com/REDACTED/reel/FAKEyjRnpMz/#]
+            image "[글 176] 대시보드"
+          link [ref=2008, url=https://www.instagram.com/REDACTED/]
+            link [ref=2009]
+              image
+        container
+          link [ref=2010, url=https://www.instagram.com/REDACTED/reel/FAKEFhaJHRp/#]
+            image "설정"
+          link [ref=2011, url=https://www.instagram.com/REDACTED/reel/FAKEJXkjQlQ/#]
+            image "Meta의 다른 [글 177]"
+      main
+        container
+          container [ref=2012]
+            video
+            group "Video player"
+              slider "[글 312]" [ref=8235, loc=role:slider[name="[글 312]"]]
+                button [ref=2927]
+                  샘플 [글 132] 문장 3
+          container
+            container
+              button [ref=3117]
+                canvas
+                link [ref=5944]
+                  image
+              container
+                link [ref=3016, url=https://www.instagram.com/REDACTED/]
+                  text "REDACTED"
+                button [ref=7994, loc=role:button[name="AI 콘텐츠"]]
+                  text "AI 콘텐츠"
+                link [ref=2565, loc=href:/reels/audio/86952119358097189/, url=https://www.instagram.com/reels/audio/88440281282860299/]
+                  text "[글 131]"
+              button [ref=8189]
+                image "[글 180] 더 보기"
+            container [ref=6295]
+              container
+                link [ref=2629, url=https://www.instagram.com/REDACTED/]
+                  image
+                container
+                  container
+                    link [ref=2877, url=https://www.instagram.com/REDACTED/]
+                      text "REDACTED"
+                    container "2026년 12월 5일"
+                      text "4일"
+                  container
+                    text "샘플 제목 1"
+                    text "샘플 제목 2"
+                    text "▶ [글 144]: 유튜브 「REDACTED」"
+                    text "https://youtu.be/FAKEVID0001"
+                    text "샘플 제목 3"
+                    text "샘플 제목 4"
+            container
+              button [ref=5877, loc=role:button[name="인사이트 보기"]]
+                text "인사이트 보기"
+              button [ref=1348, loc=role:button[name="[글 134]"]]
+                text "[글 134]"
+            container
+              container
+                container
+                  button [ref=6731]
+                    샘플 [글 132] 문장 7
+                  button [ref=8168, loc=role:button[name="0"]]
+                    text "8"
+                  button [ref=3148]
+                    image "댓글 [글 313]"
+                  button [ref=6073]
+                    image "[글 185]"
+                  button "REDACTED[글 135] 게시물 공유" [ref=9238, loc=role:button[name="REDACTED[글 135] 게시물 공유"]]
+                    샘플 [글 132] 문장 36
+                button [ref=1019]
+                  button [ref=9887]
+                    image "저장"
+              container
+                link [ref=7663, url=https://www.instagram.com/p/FAKEMuMvcGk/liked_by/]
+                  button [ref=3468]
+                    link [ref=8610]
+                      image
+                  button [ref=1566]
+                    link [ref=8788]
+                      image
+                  button [ref=6686]
+                    link [ref=1258]
+                      image
+                container
+                  link [ref=7149, loc=href:/other_account_19/, url=https://www.instagram.com/example_account_6/]
+                    text "other_account_19"
+                  text "님"
+                  link [ref=7916, url=https://www.instagram.com/p/FAKEnNiZHwi/liked_by/]
+                    text "외"
+                    text "4"
+                    text "명"
+                  text "이 좋아합니다"
+              link [ref=3621, loc=role:link[name="4일 전"], url=https://www.instagram.com/REDACTED/reel/FAKElwIuorx/]
+                container "2026년 12월 5일"
+                  text "4일 전"
+            container
+              link [ref=7640]
+                image
+              form
+                button [ref=7631]
+                  image "[글 314]"
+                textbox "댓글 [글 313]..." [ref=7769, loc=css:textarea[placeholder="댓글 [글 313]..."]]
+                  text "댓글 [글 313]..."
+        container
+          container
+            link [ref=2433, url=https://www.instagram.com/REDACTED/]
+              text "REDACTED"
+            text "[글 135] 게시물 더 보기"
+          container
+            container
+              link [ref=5012, loc=href:/REDACTED/reel/FAKEnMZXdqR/, url=https://www.instagram.com/REDACTED/reel/FAKEqkYsnmQ/]
+                image
+                image "[글 187]"
+              link [ref=3248, loc=href:/REDACTED/reel/FAKEMcWcAjd/, url=https://www.instagram.com/REDACTED/reel/FAKEWZLVvNu/]
+                image
+                image "[글 187]"
+              link [ref=1087, loc=href:/REDACTED/reel/FAKEeaVdwPq/, url=https://www.instagram.com/REDACTED/reel/FAKEApdJPab/]
+                image
+                image "[글 187]"
+            container
+              link [ref=3536, loc=href:/REDACTED/p/FAKEPOST001/, url=https://www.instagram.com/REDACTED/p/FAKEPOST001/]
+                image
+                image "[글 188]"
+              link [ref=8948, loc=href:/REDACTED/reel/FAKEkJFvGLy/, url=https://www.instagram.com/REDACTED/reel/FAKECiRpRjE/]
+                image
+                image "[글 187]"
+              link [ref=4321, loc=href:/REDACTED/reel/FAKEPOST002/, url=https://www.instagram.com/REDACTED/reel/FAKEPOST002/]
+                image
+                image "[글 187]"
+    container
+      button "[글 140]" [ref=5344, loc=role:button[name="[글 140]"]]
+        image "[글 140]"
+        text "[글 140]"
+      container
+        button "other_account_18님" [ref=9587, loc=role:button[name="other_account_18님"]]
+          image
+        button "other_account_15님" [ref=2276, loc=role:button[name="other_account_15님"]]
+          image
+        button "other_account_14님" [ref=6950, loc=role:button[name="other_account_14님"]]
+          image
+[more content below the viewport: scrollY=0, viewport 4659 / page 9537 px; scroll or use snapshot({ scope: "full_page" })]

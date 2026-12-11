@@ -1,0 +1,43 @@
+{
+  "id": "youtube",
+  "name": "유튜브",
+  "category": "channel",
+  "kind": "api",
+  "schedule": "daily",
+  "vars": {
+    "channel_id": "UCexampleChannelId00000"
+  },
+  "login": {
+    "signs": [
+      "accounts.google.com"
+    ],
+    "method": "none"
+  },
+  "pages": [
+    {
+      "id": "dashboard",
+      "url": "https://studio.youtube.com/channel/{channel_id}",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    },
+    {
+      "id": "overview",
+      "url": "https://studio.youtube.com/channel/{channel_id}/analytics/hub_overview",
+      "wait_ms": 6000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ]
+    }
+  ],
+  "options": {
+    "auth": "google",
+    "channel_id": "{channel_id}"
+  },
+  "extractor_version": 1
+}

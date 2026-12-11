@@ -1,0 +1,30 @@
+{
+  "id": "adpost",
+  "name": "네이버 애드포스트",
+  "category": "sales",
+  "kind": "ego",
+  "schedule": "daily",
+  "login": {
+    "signs": [
+      "nid.naver.com"
+    ],
+    "method": "none"
+  },
+  "pages": [
+    {
+      "id": "revenue",
+      "url": "https://adpost.naver.com/report/revenue",
+      "wait_ms": 5000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot"
+      ],
+      "download": {
+        "click": "loc=role:button[name='다운로드']",
+        "timeout_ms": 30000
+      }
+    }
+  ],
+  "extractor_version": 2
+}

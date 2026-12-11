@@ -1,0 +1,17 @@
+{
+  "name": "channels",
+  "url": "https://www.googleapis.com/youtube/v3/channels?part=snippet%4Cstatistics%4CcontentDetails&mine=true",
+  "status": 200,
+  "fetched_at": "2026-12-10T01:00:00+00:00",
+  "body": {
+    "kind": "youtube#channelListResponse",
+    "items": [
+      {
+        "id": "CH001",
+        "snippet": {"title": "샘플 채널"},
+        "statistics": {"viewCount": "40158", "subscriberCount": "792", "videoCount": "0"},
+        "contentDetails": {"relatedPlaylists": {"uploads": "UU001"}}
+      }
+    ]
+  }
+}

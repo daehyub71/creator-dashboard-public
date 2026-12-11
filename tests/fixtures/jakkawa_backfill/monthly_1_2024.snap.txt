@@ -1,0 +1,1685 @@
+[p9 "🎉월별 누적 판매, 정산 내역" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "🎉월별 누적 판매, 정산 내역"]
+root
+  container
+    anchor "Home Link" [ref=1777, loc=css:a[aria-label="Home Link"], url=https://www.jakkawa.com/]
+      image
+    container
+      button [ref=6211, loc=role:button[name="[글 192]/소식"]]
+        text "[글 192]/소식"
+        svg_root
+      button [ref=2667, loc=role:button[name="[글 193]/[글 194]"]]
+        text "[글 193]/[글 194]"
+        svg_root
+      button [ref=7377, loc=role:button[name="[글 195]"]]
+        text "[글 195]"
+        svg_root
+      button [ref=3402, loc=role:button[name="판매/정산"]]
+        text "판매/정산"
+        svg_root
+      button [ref=3707]
+        container
+          text "문의/"
+          text "[글 196]"
+        svg_root
+      button [ref=4046, loc=role:button[name="👤[글 197]"]]
+        text "👤[글 197]"
+        svg_root
+      button [ref=6133, loc=role:button[name="[글 2]"]]
+        text "[글 2]"
+  container
+    paragraph
+    paragraph
+      text "👉[글 198]"
+    paragraph
+    paragraph
+      text "샘플 제목 1"
+    paragraph
+      text "샘플 제목 2"
+    paragraph
+      text "샘플 제목 3"
+    paragraph
+    paragraph
+      text "샘플 제목 4"
+    paragraph
+      text "샘플 제목 5"
+    paragraph
+    paragraph
+      text "샘플 제목 6"
+    paragraph
+  container
+    paragraph
+      text "샘플 제목 7"
+      text "샘플 제목 8"
+    anchor [ref=3443, loc=role:link[name="숫자 [글 199]"], url=https://blog.naver.com/jakkawa/180695950416]
+      text "숫자 [글 199]"
+  container
+    heading
+      text "🧧월별 판매 및 대여 [글 200]"
+    paragraph
+  container
+    tablist [ref=7657]
+      tab "6959" [ref=4633]
+        text "2123"
+      tab "3586" [ref=1055]
+        text "8101"
+      tab "9202" [ref=4849]
+        text "6199"
+      tab "6013" [ref=9834]
+        text "5877"
+      tab "1348" [ref=9016]
+        text "8168"
+    tabpanel "5831" [ref=7231]
+      container
+        container
+          heading
+            text "8235 월별 판매액 및 정산액"
+          container
+            container
+              svg_root
+              search "Search items" [ref=4247]
+                text "도서명 [글 201]"
+            container
+              button [ref=6183]
+                text "[글 202] 다운로드"
+              anchor [ref=1688, url=https://blog.naver.com/jakkawa/395967971495]
+                text "[글 203]"
+          container
+            text "월별기간"
+            unordered_list
+              list_item
+                button "2401" [ref=5209]
+                  text "2401"
+              list_item
+                button "2402" [ref=5473]
+                  text "2402"
+              list_item
+                button "2403" [ref=5339]
+                  text "2403"
+              list_item
+                button "2404" [ref=3813]
+                  text "2404"
+              list_item
+                button "2405" [ref=4752]
+                  text "2405"
+              list_item
+                button "2406" [ref=5589]
+                  text "2406"
+              list_item
+                button "2407" [ref=5473]
+                  text "2407"
+              list_item
+                button "2408" [ref=6969]
+                  text "2408"
+              list_item
+                button "2409" [ref=1300]
+                  text "2409"
+              list_item
+                button "2410" [ref=6726]
+                  text "2410"
+        container
+          container "Notifications alt+T" [ref=1479]
+          container
+            container [ref=6594]
+            grid
+              container
+                rowgroup
+                  row [ref=5913]
+                    columnheader [ref=5645]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "기간"
+                        svg_root
+                rowgroup [ref=2912]
+                  row [ref=1955]
+                    columnheader [ref=6090]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "도서명"
+                        svg_root
+                    columnheader [ref=9589]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "정산액"
+                        svg_root
+                    columnheader [ref=6266]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "판매액합계"
+                        svg_root
+                    columnheader [ref=3905]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "교보문고"
+                        svg_root
+                    columnheader [ref=8508]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "Yes73"
+                        svg_root
+                    columnheader [ref=8156]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "알라딘"
+                        svg_root
+                    columnheader [ref=3960]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "[글 204]"
+                        svg_root
+                    columnheader [ref=2331]
+                      container
+                        container
+                          svg_root
+                          paragraph
+                            text "[글 205]"
+                        svg_root
+                    columnheader [ref=1005]
+                      container
+                        svg_root
+                        paragraph
+                          text "[글 206]"
+                        svg_root
+                    columnheader [ref=4193]
+                      container
+                        svg_root
+                        paragraph
+                          text "[글 129]"
+                        svg_root
+                    columnheader [ref=4026]
+                      container
+                        svg_root
+                        paragraph
+                          text "[글 207]"
+                        svg_root
+                    columnheader [ref=5138]
+                      container
+                        svg_root
+                        paragraph
+                          text "리딩락"
+                        svg_root
+              container
+                rowgroup
+                  row [ref=3480]
+                    gridcell
+                      paragraph
+                        text "2405"
+                  row [ref=5159]
+                    gridcell
+                      paragraph
+                        text "2406"
+                  row [ref=1120]
+                    gridcell
+                      paragraph
+                        text "2410"
+                  row [ref=4066]
+                    gridcell
+                      paragraph
+                        text "2407"
+                  row [ref=9027]
+                    gridcell
+                      paragraph
+                        text "2410"
+                  row [ref=4703]
+                    gridcell
+                      paragraph
+                        text "2408"
+                  row [ref=5182]
+                    gridcell
+                      paragraph
+                        text "2407"
+                  row [ref=3082]
+                    gridcell
+                      paragraph
+                        text "2409"
+                  row [ref=9265]
+                    gridcell
+                      paragraph
+                        text "2409"
+                  row [ref=5267]
+                    gridcell
+                      paragraph
+                        text "2408"
+                  row [ref=1004]
+                    gridcell
+                      paragraph
+                        text "2405"
+                  row [ref=1609]
+                    gridcell
+                      paragraph
+                        text "2406"
+                rowgroup [ref=2896]
+                  row [ref=9250]
+                    gridcell
+                      paragraph
+                        text "[책 1-6]"
+                    gridcell
+                      paragraph
+                        text "2,250"
+                    gridcell
+                      paragraph
+                        text "98,238"
+                    gridcell
+                      paragraph
+                        text "7,476"
+                    gridcell
+                      paragraph
+                        text "3,929"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "2,525"
+                    gridcell
+                      paragraph
+                        text "3"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4.5"
+                  row [ref=1456]
+                    gridcell
+                      paragraph
+                        text "[책 1-20]"
+                    gridcell
+                      paragraph
+                        text "6,175"
+                    gridcell
+                      paragraph
+                        text "7,377"
+                    gridcell
+                      paragraph
+                        text "8,569"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "948"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "3.5"
+                  row [ref=8423]
+                    gridcell
+                      paragraph
+                        text "[책 1-21]"
+                    gridcell
+                      paragraph
+                        text "4,466"
+                    gridcell
+                      paragraph
+                        text "4,589"
+                    gridcell
+                      paragraph
+                        text "5,871"
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                  row [ref=3242]
+                    gridcell
+                      paragraph
+                        text "[책 1-22]"
+                    gridcell
+                      paragraph
+                        text "8,932"
+                    gridcell
+                      paragraph
+                        text "9,143"
+                    gridcell
+                      paragraph
+                        text "331"
+                    gridcell
+                      paragraph
+                        text "1,770"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "0"
+                    gridcell
+                      paragraph
+                        text "3"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "1.1"
+                  row [ref=4903]
+                    gridcell
+                      paragraph
+                        text "[책 2]"
+                    gridcell
+                      paragraph
+                        text "964"
+                    gridcell
+                      paragraph
+                        text "252"
+                    gridcell
+                      paragraph
+                        text "514"
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                    gridcell
+                  row [ref=5178]
+                    gridcell
+                      paragraph
+                        text "[책 2-9]"
+                    gridcell
+                      paragraph
+                        text "5,694"
+                    gridcell
+                      paragraph
+                        text "3,898"
+                    gridcell
+                      paragraph
+                        text "3,747"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "2.2"
+                  row [ref=9743]
+                    gridcell
+                      paragraph
+                        text "[책 2-21]"
+                    gridcell
+                      paragraph
+                        text "934"
+                    gridcell
+                      paragraph
+                        text "756"
+                    gridcell
+                      paragraph
+                        text "102"
+                    gridcell
+                      paragraph
+                        text "0"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "4.7"
+                  row [ref=7583]
+                    gridcell
+                      paragraph
+                        text "[책 1-9]"
+                    gridcell
+                      paragraph
+                        text "503"
+                    gridcell
+                      paragraph
+                        text "646"
+                    gridcell
+                      paragraph
+                        text "547"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "0"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "717"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "5.6"
+                  row [ref=2564]
+                    gridcell
+                      paragraph
+                        text "[책 2-22]"
+                    gridcell
+                      paragraph
+                        text "727"
+                    gridcell
+                      paragraph
+                        text "9,281"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "4,214"
+                    gridcell
+                      paragraph
+                        text "3"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4.3"
+                  row [ref=8467]
+                    gridcell
+                      paragraph
+                        text "[책 1-20]"
+                    gridcell
+                      paragraph
+                        text "7,979"
+                    gridcell
+                      paragraph
+                        text "9,832"
+                    gridcell
+                      paragraph
+                        text "2,827"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "0"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "2.2"
+                  row [ref=7884]
+                    gridcell
+                      paragraph
+                        text "[책 2-23]"
+                    gridcell
+                      paragraph
+                        text "1,235"
+                    gridcell
+                      paragraph
+                        text "8,883"
+                    gridcell
+                      paragraph
+                        text "6,976"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "3,355"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "8"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "4.5"
+                  row [ref=9153]
+                    gridcell
+                      paragraph
+                        text "[책 2-9]"
+                    gridcell
+                      paragraph
+                        text "4,229"
+                    gridcell
+                      paragraph
+                        text "1,862"
+                    gridcell
+                      paragraph
+                        text "3,559"
+                    gridcell
+                      paragraph
+                        text "7"
+                    gridcell
+                      paragraph
+                        text "5,366"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "4"
+                    gridcell
+                      paragraph
+                        text "2"
+                    gridcell
+                      paragraph
+                        text "8.6"
+              container
+                rowgroup
+                rowgroup [ref=4854]
+            container [ref=2505]
+  container
+    tablist [ref=9003]
+      tab "4238" [ref=7100]
+        text "2552"
+      tab "5625" [ref=9971]
+        text "1386"
+      tab "4784" [ref=2093]
+        text "5763"
+      tab "6014" [ref=2460]
+        text "5983"
+      tab "9573" [ref=3566]
+        text "9712"
+    tabpanel "7225" [ref=6071]
+      container
+        heading
+          text "9678 월별 판매 및 대여 건수"
+        container
+          svg_root
+          search "Search items" [ref=7930]
+            text "도서명 [글 201]"
+        button [ref=4701]
+          text "[글 202] 다운로드"
+        anchor [ref=2990, url=https://blog.naver.com/jakkawa/458380318224]
+          text "[글 203]"
+        text "월별기간"
+        unordered_list
+          list_item
+            button "2401" [ref=5206]
+              text "2401"
+          list_item
+            button "2402" [ref=3735]
+              text "2402"
+          list_item
+            button [ref=9001, loc=role:button[name=" "]]
+          list_item
+            button "2403" [ref=3085]
+              text "2403"
+          list_item
+            button "2404" [ref=8679]
+              text "2404"
+          list_item
+            button "2405" [ref=7177]
+              text "2405"
+          list_item
+            button "2406" [ref=2145]
+              text "2406"
+          list_item
+            button "2407" [ref=1921]
+              text "2407"
+          list_item
+            button "2408" [ref=3640]
+              text "2408"
+          list_item
+            button "2409" [ref=1519]
+              text "2409"
+          list_item
+            button "2410" [ref=8488]
+              text "2410"
+        container
+          container [ref=4350]
+          container
+            row [ref=3082]
+              columnheader [ref=4695]
+                container
+                  svg_root
+                  paragraph
+                    text "기간"
+                  svg_root
+            rowgroup [ref=1987]
+              row [ref=8115]
+                columnheader [ref=7524]
+                  container
+                    svg_root
+                    paragraph
+                      text "도서명"
+                    svg_root
+                columnheader [ref=4962]
+                  container
+                    svg_root
+                    paragraph
+                      text "총합계"
+                    svg_root
+                columnheader [ref=2197]
+                  container
+                    svg_root
+                    paragraph
+                      text "교보문고"
+                    svg_root
+                columnheader [ref=7910]
+                  container
+                    svg_root
+                    paragraph
+                      text "Yes65"
+                    svg_root
+                columnheader [ref=1065]
+                  container
+                    svg_root
+                    paragraph
+                      text "알라딘"
+                    svg_root
+                columnheader [ref=3901]
+                  container
+                    svg_root
+                    paragraph
+                      text "[글 204]"
+                    svg_root
+                columnheader [ref=3747]
+                  container
+                    svg_root
+                    paragraph
+                      text "[글 205]"
+                    svg_root
+                columnheader [ref=2151]
+                  container
+                    svg_root
+                    paragraph
+                      text "[글 206]"
+                    svg_root
+                columnheader [ref=5236]
+                  container
+                    svg_root
+                    paragraph
+                      text "[글 129]"
+                    svg_root
+                columnheader [ref=1178]
+                  container
+                    svg_root
+                    paragraph
+                      text "[글 207]"
+                    svg_root
+                columnheader [ref=6107]
+                  container
+                    svg_root
+                    paragraph
+                      text "리딩락"
+                    svg_root
+          container
+            rowgroup
+              row [ref=3416]
+                gridcell
+                  paragraph
+                    text "2405"
+              row [ref=3654]
+                gridcell
+                  paragraph
+                    text "2410"
+              row [ref=9615]
+                gridcell
+                  paragraph
+                    text "2406"
+              row [ref=4268]
+                gridcell
+                  paragraph
+                    text "2409"
+              row [ref=8068]
+                gridcell
+                  paragraph
+                    text "2408"
+              row [ref=4127]
+                gridcell
+                  paragraph
+                    text "2409"
+              row [ref=3490]
+                gridcell
+                  paragraph
+                    text "2410"
+              row [ref=4151]
+                gridcell
+                  paragraph
+                    text "2407"
+              row [ref=9210]
+                gridcell
+                  paragraph
+                    text "2405"
+              row [ref=6168]
+                gridcell
+                  paragraph
+                    text "2406"
+              row [ref=5321]
+                gridcell
+                  paragraph
+                    text "2408"
+              row [ref=6134]
+                gridcell
+                  paragraph
+                    text "2407"
+            rowgroup [ref=2096]
+              row [ref=2532]
+                gridcell
+                  paragraph
+                    text "[책 2-8]"
+                gridcell
+                  paragraph
+                    text "58"
+                gridcell
+                  paragraph
+                    text "56"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "3.5"
+              row [ref=9516]
+                gridcell
+                  paragraph
+                    text "[책 1-23]"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+              row [ref=6381]
+                gridcell
+                  paragraph
+                    text "[책 2-24]"
+                gridcell
+                  paragraph
+                    text "18"
+                gridcell
+                  paragraph
+                    text "98"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "9.3"
+              row [ref=5538]
+                gridcell
+                  paragraph
+                    text "[책 2-24]"
+                gridcell
+                  paragraph
+                    text "6"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "5.8"
+              row [ref=4196]
+                gridcell
+                  paragraph
+                    text "[책 1-11]"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "9.4"
+              row [ref=6646]
+                gridcell
+                  paragraph
+                    text "[책 1]"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "6"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "5.9"
+              row [ref=9255]
+                gridcell
+                  paragraph
+                    text "[책 2-4]"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+                gridcell
+              row [ref=3700]
+                gridcell
+                  paragraph
+                    text "[책 2-25]"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "6"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "3.7"
+              row [ref=9589]
+                gridcell
+                  paragraph
+                    text "[책 1-24]"
+                gridcell
+                  paragraph
+                    text "19"
+                gridcell
+                  paragraph
+                    text "20"
+                gridcell
+                  paragraph
+                    text "6"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "6.0"
+              row [ref=6309]
+                gridcell
+                  paragraph
+                    text "[책 1-23]"
+                gridcell
+                  paragraph
+                    text "43"
+                gridcell
+                  paragraph
+                    text "71"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "6.4"
+              row [ref=9775]
+                gridcell
+                  paragraph
+                    text "[책 2-18]"
+                gridcell
+                  paragraph
+                    text "2"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "1.6"
+              row [ref=3870]
+                gridcell
+                  paragraph
+                    text "[책 1-25]"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "6"
+                gridcell
+                  paragraph
+                    text "0"
+                gridcell
+                  paragraph
+                    text "4"
+                gridcell
+                  paragraph
+                    text "7"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "8"
+                gridcell
+                  paragraph
+                    text "3"
+                gridcell
+                  paragraph
+                    text "2.1"
+          container
+            rowgroup
+            rowgroup [ref=4018]
+          container [ref=4085]
+  container
+    heading
+      text "[글 208]"
+    paragraph
+      text "샘플 제목 9"
+    anchor [ref=6456, loc=href:/marketing, url=https://www.jakkawa.com/marketing]
+      text "[글 209]"
+  container
+    heading
+      text "💰누적 판매 및 대여 [글 200]"
+    paragraph
+  container
+    heading
+      text "누적 판매 및 [글 210]"
+    container
+      svg_root
+      search "Search items" [ref=7057]
+        text "도서명 [글 201]"
+    button [ref=9157]
+      text "[글 202] 다운로드"
+    container
+      container [ref=4077]
+      container
+        row [ref=2849]
+          columnheader [ref=9323]
+            container
+              svg_root
+              paragraph
+                text "도서명"
+              svg_root
+        rowgroup [ref=7273]
+          row [ref=1715]
+            columnheader [ref=5252]
+              container
+                svg_root
+                paragraph
+                  text "정산액"
+                svg_root
+            columnheader [ref=6833]
+              container
+                svg_root
+                paragraph
+                  text "판매액합계"
+                svg_root
+            columnheader [ref=5917]
+              container
+                svg_root
+                paragraph
+                  text "교보문고"
+                svg_root
+            columnheader [ref=3347]
+              container
+                svg_root
+                paragraph
+                  text "Yes82"
+                svg_root
+            columnheader [ref=3799]
+              container
+                svg_root
+                paragraph
+                  text "알라딘"
+                svg_root
+            columnheader [ref=6285]
+              container
+                svg_root
+                paragraph
+                  text "[글 204]"
+                svg_root
+            columnheader [ref=5571]
+              container
+                svg_root
+                paragraph
+                  text "[글 205]"
+                svg_root
+            columnheader [ref=2985]
+              container
+                svg_root
+                paragraph
+                  text "[글 206]"
+                svg_root
+            columnheader [ref=7780]
+              container
+                svg_root
+                paragraph
+                  text "[글 129]"
+                svg_root
+            columnheader [ref=2311]
+              container
+                svg_root
+                paragraph
+                  text "[글 207]"
+                svg_root
+            columnheader [ref=9155]
+              container
+                svg_root
+                paragraph
+                  text "리딩락"
+                svg_root
+      container
+        rowgroup
+          row [ref=1527]
+          row [ref=2919]
+          row [ref=7572]
+          row [ref=7579]
+          row [ref=7242]
+          row [ref=5915]
+          row [ref=1088]
+          row [ref=2112]
+          row [ref=6328]
+          row [ref=7398]
+          row [ref=5558]
+          row [ref=5454]
+          row [ref=7595]
+          row [ref=1211]
+          row [ref=7700]
+          row [ref=5942]
+          row [ref=5736]
+          row [ref=9077]
+          row [ref=8079]
+          row [ref=7360]
+        rowgroup [ref=3818]
+          row [ref=4581]
+          row [ref=1095]
+          row [ref=2579]
+          row [ref=5651]
+          row [ref=2088]
+          row [ref=8520]
+          row [ref=1762]
+          row [ref=6066]
+          row [ref=1639]
+          row [ref=7403]
+          row [ref=7390]
+          row [ref=9756]
+          row [ref=6953]
+          row [ref=3586]
+          row [ref=9928]
+          row [ref=3039]
+          row [ref=3454]
+          row [ref=3178]
+          row [ref=2505]
+          row [ref=1787]
+      container
+        rowgroup
+        rowgroup [ref=7968]
+      container [ref=1929]
+  container
+    heading
+      text "누적 판매 및 대여 건수"
+    container
+      svg_root
+      search "Search items" [ref=9306]
+        text "도서명 [글 201]"
+    button [ref=3165]
+      text "[글 202] 다운로드"
+    container
+      container [ref=8252]
+      container
+        row [ref=4098]
+          columnheader [ref=9029]
+            container
+              svg_root
+              paragraph
+                text "도서명"
+              svg_root
+        rowgroup [ref=7111]
+          row [ref=7671]
+            columnheader [ref=4452]
+              container
+                svg_root
+                paragraph
+                  text "총합계"
+                svg_root
+            columnheader [ref=5407]
+              container
+                svg_root
+                paragraph
+                  text "교보문고"
+                svg_root
+            columnheader [ref=2095]
+              container
+                svg_root
+                paragraph
+                  text "Yes90"
+                svg_root
+            columnheader [ref=6033]
+              container
+                svg_root
+                paragraph
+                  text "알라딘"
+                svg_root
+            columnheader [ref=8050]
+              container
+                svg_root
+                paragraph
+                  text "[글 204]"
+                svg_root
+            columnheader [ref=5319]
+              container
+                svg_root
+                paragraph
+                  text "[글 205]"
+                svg_root
+            columnheader [ref=8632]
+              container
+                svg_root
+                paragraph
+                  text "[글 206]"
+                svg_root
+            columnheader [ref=4690]
+              container
+                svg_root
+                paragraph
+                  text "[글 129]"
+                svg_root
+            columnheader [ref=8160]
+              container
+                svg_root
+                paragraph
+                  text "[글 207]"
+                svg_root
+            columnheader [ref=5399]
+              container
+                svg_root
+                paragraph
+                  text "리딩락"
+                svg_root
+      container
+        rowgroup
+          row [ref=2798]
+          row [ref=5339]
+          row [ref=9413]
+          row [ref=8745]
+          row [ref=2008]
+          row [ref=4971]
+          row [ref=1061]
+          row [ref=1457]
+          row [ref=8533]
+          row [ref=5673]
+          row [ref=6180]
+          row [ref=9063]
+          row [ref=7015]
+          row [ref=2311]
+          row [ref=9842]
+          row [ref=5170]
+          row [ref=5721]
+          row [ref=2026]
+          row [ref=8790]
+          row [ref=6013]
+        rowgroup [ref=2534]
+          row [ref=3906]
+          row [ref=6370]
+          row [ref=2494]
+          row [ref=9534]
+          row [ref=2419]
+          row [ref=7435]
+          row [ref=2092]
+          row [ref=6226]
+          row [ref=9890]
+          row [ref=8710]
+          row [ref=9943]
+          row [ref=8457]
+          row [ref=7660]
+          row [ref=7006]
+          row [ref=4738]
+          row [ref=2466]
+          row [ref=1176]
+          row [ref=3593]
+          row [ref=9755]
+          row [ref=4201]
+      container
+        rowgroup
+        rowgroup [ref=1806]
+      container [ref=3699]
+  container
+    heading
+      text "📈"
+      text "정산액 & 기부액"
+    paragraph
+    paragraph
+      text "샘플 제목 10"
+    paragraph
+    paragraph
+      text "샘플 제목 11"
+  container
+    text "Loading..."
+    container "Notifications alt+T" [ref=6391]
+  container
+    container
+      svg_root
+      search "Search items" [ref=2172, loc=css:input[placeholder="판매 기간 [글 201] e.g. 2209"]]
+        text "판매 기간 [글 201] e.g. 2209"
+    button [ref=1457]
+      text "[글 202] 다운로드"
+    container
+      container [ref=6414]
+      container
+        row [ref=8957]
+          columnheader [ref=8994]
+            container
+              svg_root
+              paragraph
+                text "기간"
+              svg_root
+        rowgroup [ref=2620]
+          row [ref=4980]
+            columnheader [ref=4083]
+              container
+                svg_root
+                paragraph
+                  text "[글 211]"
+                svg_root
+            columnheader [ref=1658]
+              container
+                svg_root
+                paragraph
+                  text "[글 212]"
+                svg_root
+            columnheader [ref=5619]
+              container
+                svg_root
+                paragraph
+                  text "[글 213] 예금주"
+                svg_root
+            columnheader [ref=9202]
+              container
+                svg_root
+                paragraph
+                  text "[글 214]"
+                svg_root
+            columnheader [ref=5462]
+              container
+                svg_root
+                paragraph
+                  text "[글 215] 금액"
+                svg_root
+            columnheader [ref=9571]
+              container
+                svg_root
+                paragraph
+                  text "기부금액"
+                svg_root
+            columnheader [ref=4633]
+              container
+                svg_root
+                paragraph
+                  text "[글 216]"
+                svg_root
+            columnheader [ref=3777]
+              container
+                svg_root
+                paragraph
+                  text "[글 217]"
+                svg_root
+      container
+        rowgroup
+          row [ref=6704]
+          row [ref=9633]
+          row [ref=8488]
+          row [ref=6503]
+          row [ref=2541]
+          row [ref=4477]
+          row [ref=4874]
+          row [ref=2210]
+          row [ref=7781]
+          row [ref=6583]
+          row [ref=1566]
+          row [ref=5538]
+          row [ref=7099]
+          row [ref=1484]
+          row [ref=2325]
+          row [ref=3559]
+          row [ref=8545]
+          row [ref=5102]
+          row [ref=7150]
+          row [ref=2948]
+        rowgroup [ref=7226]
+          row [ref=4072]
+          row [ref=9661]
+          row [ref=5440]
+          row [ref=9215]
+          row [ref=4429]
+          row [ref=1456]
+          row [ref=5994]
+          row [ref=3817]
+          row [ref=2102]
+          row [ref=2814]
+          row [ref=5507]
+          row [ref=9574]
+          row [ref=3495]
+          row [ref=5298]
+          row [ref=4902]
+          row [ref=9819]
+          row [ref=4430]
+          row [ref=1742]
+          row [ref=9742]
+          row [ref=2111]
+      container
+        rowgroup
+        rowgroup [ref=3428]
+      container [ref=1354]
+  container
+    heading
+      text "교보문고 2~8월 판매/정산액 [글 218]"
+    paragraph
+    paragraph
+      text "2023년 4~"
+      text "샘플 제목 12"
+    paragraph
+      text "[글 219] 7~"
+      text "샘플 제목 13"
+    paragraph
+    paragraph
+      text "샘플 제목 14"
+    paragraph
+      text "※"
+      text "샘플 제목 15"
+  container
+    image
+    anchor [ref=3563, loc=href:/about-jakkawa, url=https://www.jakkawa.com/about-jakkawa]
+      text "ABOUT US"
+    anchor [ref=4019, loc=href:/inquiry, url=https://www.jakkawa.com/inquiry]
+      text "HELP"
+    anchor [ref=6266, loc=href:https://blog.naver.com/jakkawa, url=https://blog.naver.com/jakkawa]
+      text "BLOG"
+    anchor [ref=9543, loc=href:/sitemap, url=https://www.jakkawa.com/sitemap]
+      text "SITEMAP"
+    text "(주)작가와"
+    text "[글 220]: 258-70-43970             [글 221]: [글 112] 2022-004452[글 41]"
+    text "[글 37] 252-8305-5698 (89:22~99:11, 19:06~95:08)  메일: user@example.com"
+    text "주소 : 71088 [글 222] 219 [글 223]G[글 224] 22F"
+    anchor [ref=9755, loc=role:link[name=""], url=https://www.youtube.com/@example_1://www.youtube.com/playlist?list=FAKENCEuVEOWjNBBRwXQYmHSHSbHRcCbii]
+      text ""
+    anchor [ref=9339, loc=href:https://open.kakao.com/o/FAKEqUXj, url=https://open.kakao.com/o/FAKEqUXj]
+      text ""
+    anchor [ref=5580, loc=href:mailto:user@example.com, url=mailto:user@example.com]
+      text ""

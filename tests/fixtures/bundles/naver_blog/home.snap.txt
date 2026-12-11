@@ -1,0 +1,14 @@
+샘플 문장
+root
+  iframe [ref=4, url=https://blog.naver.com/PostList.naver?…]
+  ... ([글 225]: 인용 줄 [글 226] 남김)
+                    샘플 문장
+                      text "REDACTED"
+                      container
+                        text ""
+                        text "샘플 문장"
+                    샘플 문장
+                      text "53.0만 인용"
+                      text ""
+                  paragraph
+                    text "샘플 문장"

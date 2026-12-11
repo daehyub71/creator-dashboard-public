@@ -1,0 +1,30 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+
+# 가상환경 · 캐시
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# 실데이터는 저장소 밖(~/.cache/creator-dashboard)에 두지만, 혹시 생긴 것도 막는다
+data/
+raw/
+*.sqlite3
+*.db
+*.xlsx
+*.xls
+*.csv
+!tests/fixtures/**/*.csv
+.DS_Store
+
+# 편집기 설정
+.obsidian/
+
+# 인증 정보(실제는 ~/.cache/creator-dashboard/secrets/ 에 둔다)
+secrets/

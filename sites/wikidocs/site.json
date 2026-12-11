@@ -1,0 +1,63 @@
+{
+  "id": "wikidocs",
+  "name": "위키독스",
+  "category": "channel",
+  "kind": "ego",
+  "schedule": "daily",
+  "vars": {
+    "book_1": "10001",
+    "book_2": "10002",
+    "book_3": "10003"
+  },
+  "login": {
+    "signs": [
+      "login",
+      "accounts.google.com"
+    ],
+    "method": "google_button",
+    "button": "text=구글 로그인"
+  },
+  "pages": [
+    {
+      "id": "book_{book_1}",
+      "url": "https://wikidocs.net/book/{book_1}/stats/",
+      "wait_ms": 4000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot",
+        "chart"
+      ]
+    },
+    {
+      "id": "book_{book_2}",
+      "url": "https://wikidocs.net/book/{book_2}/stats/",
+      "wait_ms": 4000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot",
+        "chart"
+      ]
+    },
+    {
+      "id": "book_{book_3}",
+      "url": "https://wikidocs.net/book/{book_3}/stats/",
+      "wait_ms": 4000,
+      "capture": [
+        "text",
+        "snapshot",
+        "screenshot",
+        "chart"
+      ]
+    }
+  ],
+  "options": {
+    "books": [
+      "{book_1}",
+      "{book_2}",
+      "{book_3}"
+    ]
+  },
+  "extractor_version": 2
+}

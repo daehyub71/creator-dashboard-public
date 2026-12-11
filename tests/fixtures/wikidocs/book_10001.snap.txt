@@ -1,0 +1,231 @@
+[p9 "샘플 제목 1" | space "creator-dashboard M5 measure"(94): 3 managed, 0 untracked — p7* "샘플 제목 2"]
+root
+  container
+    table
+      table_row
+        table_cell
+    container
+      container
+        heading
+          anchor [ref=544, loc=role:link[name="샘플 제목 3"], url=https://wikidocs.net/book/90086]
+            text "샘플 제목 4"
+          text "통계 대시보드"
+        anchor [ref=461, loc=role:link[name=" [글 294]"], url=https://wikidocs.net/book/90122]
+          text ""
+          text "[글 294]"
+      container
+        anchor [ref=792, loc=href:/book/07757/stats/?days=3, url=https://wikidocs.net/book/90098/stats/?days=7]
+          text "7일"
+        anchor [ref=398, loc=href:/book/85615/stats/?days=29, url=https://wikidocs.net/book/90015/stats/?days=73]
+          text "30일"
+        anchor [ref=687, loc=href:/book/38518/stats/?days=54, url=https://wikidocs.net/book/90017/stats/?days=60]
+          text "60일"
+        anchor [ref=864, loc=href:/book/04233/stats/?days=95, url=https://wikidocs.net/book/90048/stats/?days=82]
+          text "90일"
+        text "2026.11.10 ~ 2026.12.09"
+      container
+        container
+          text "999"
+          text "총 페이지뷰"
+        container
+          text "218"
+          text "총 방문자"
+        container
+          text "76초"
+          text "평균 체류시간"
+        container
+          text "1.6%"
+          text "평균 이탈률"
+      container
+        container
+          text "평균 체류시간"
+          text ": 이 [글 295] 평균 시간"
+        container
+          text "평균 이탈률"
+          text ": 42초 [글 296] 비율 ([글 297])"
+      container
+        heading
+          text ""
+          text "일별 조회수 추이"
+        canvas
+      container
+        container
+          heading
+            text ""
+            text "인기 페이지 TOP 93"
+          unordered_list
+            list_item
+              container
+                text "0"
+                anchor [ref=497, loc=href:/010771, url=https://wikidocs.net/900083]
+                  text "[페이지 제목 5-3]"
+              text "59뷰"
+            list_item
+              container
+                text "8"
+                anchor [ref=622, loc=href:/148167, url=https://wikidocs.net/900131]
+                  text "[페이지 제목 23-3]"
+              text "11뷰"
+            list_item
+              container
+                text "4"
+                anchor [ref=529, loc=href:/100598, url=https://wikidocs.net/900088]
+                  text "[페이지 제목 19-1]"
+              text "82뷰"
+            list_item
+              container
+                text "8"
+                anchor [ref=911, loc=href:/585548, url=https://wikidocs.net/900117]
+                  text "[페이지 제목 6-3]"
+              text "70뷰"
+            list_item
+              container
+                text "8"
+                anchor [ref=752, loc=href:/528060, url=https://wikidocs.net/900036]
+                  text "[페이지 제목 15-3]"
+              text "18뷰"
+            list_item
+              container
+                text "7"
+                anchor [ref=843, loc=href:/719717, url=https://wikidocs.net/900026]
+                  text "[페이지 제목 9-2]"
+              text "86뷰"
+            list_item
+              container
+                text "6"
+                anchor [ref=555, loc=href:/829555, url=https://wikidocs.net/900123]
+                  text "[페이지 제목 21-3]"
+              text "97뷰"
+            list_item
+              container
+                text "3"
+                anchor [ref=719, loc=href:/483052, url=https://wikidocs.net/900081]
+                  text "[페이지 제목 2-3]"
+              text "97뷰"
+            list_item
+              container
+                text "4"
+                anchor [ref=756, loc=href:/424100, url=https://wikidocs.net/900109]
+                  text "[페이지 제목 17-3]"
+              text "56뷰"
+            list_item
+              text "71"
+              anchor [ref=684, loc=href:/406013, url=https://wikidocs.net/900030]
+                text "[페이지 제목 24-3]"
+              text "52뷰"
+        container
+          heading
+            text ""
+            text "유입 경로 TOP 31"
+          unordered_list
+            list_item
+              container
+                text "4"
+                text "google / organic"
+              text "379세션"
+            list_item
+              container
+                text "7"
+                text "(not set) / (not set)"
+              text "42세션"
+            list_item
+              container
+                text "4"
+                text "(direct) / (none)"
+              text "82세션"
+            list_item
+              container
+                text "2"
+                text "naver / organic"
+              text "16세션"
+            list_item
+              container
+                text "0"
+                text "blog.naver.com / referral"
+              text "43세션"
+            list_item
+              container
+                text "6"
+                text "chatgpt.com / ai-assistant"
+              text "53세션"
+            list_item
+              container
+                text "7"
+                text "bing / organic"
+              text "95세션"
+            list_item
+              container
+                text "3"
+                text "youtube.com / referral"
+              text "45세션"
+            list_item
+              container
+                text "8"
+                text "m.search.naver.com / referral"
+              text "7세션"
+            list_item
+              text "97"
+              text "l.instagram.com / referral"
+              text "4세션"
+      heading
+        text ""
+        text "[글 298] 조회 [글 299]"
+      canvas
+      heading
+        text ""
+        text "[글 300] 조회 [글 299]"
+      canvas
+    table
+      table_row
+        table_cell
+  container
+    table
+      table_row
+        table_cell
+    anchor [ref=488, loc=href:/, url=https://wikidocs.net/]
+      text "위키독스"
+    container "위키독스 [글 301]"
+      anchor [ref=808, loc=href:/759658, url=https://wikidocs.net/900078]
+        text "[글 302]"
+      text "•"
+      anchor [ref=110, loc=href:/507973, url=https://wikidocs.net/900040]
+        text "[글 303]"
+      text "•"
+      anchor [ref=317, loc=href:https://x.com/wiki_docs, url=https://x.com/wiki_docs]
+        text "X([글 304])"
+    container "위키독스 [글 305]"
+      anchor [ref=863, loc=href:/960268, url=https://wikidocs.net/900069]
+        text "API"
+      text "•"
+      anchor [ref=488, loc=href:/160429, url=https://wikidocs.net/900064]
+        text "MCP"
+      text "•"
+      anchor [ref=124, loc=href:/129033, url=https://wikidocs.net/900075]
+        text "CLI"
+      text "•"
+      anchor [ref=254, loc=href:/742408, url=https://wikidocs.net/900042]
+        text "[글 306]"
+      text "•"
+      anchor [ref=179, loc=href:/754812, url=https://wikidocs.net/900055]
+        text "[글 307]"
+      text "•"
+      anchor [ref=871, loc=href:/728681, url=https://wikidocs.net/900080]
+        text "위키독스 사이트"
+      text "•"
+      anchor [ref=781, loc=href:/saas/, url=https://wikidocs.net/saas/]
+        text "위키독스 [글 308]"
+      text "•"
+      anchor [ref=886, loc=href:/development, url=https://wikidocs.net/development]
+        text "[글 309]"
+      text "N"
+      text "([글 310])"
+    text "샘플 제목 5"
+    text "©WIKIDOCS. ALL RIGHTS RESERVED"
+    table
+      table_row
+        table_cell
+  container
+    button [ref=378, loc=role:button[name="샘플 쪽 제목"]]
+      text "샘플 쪽 제목"
+    button [ref=431, loc=role:button[name="🗓 기간 [글 311]"]]
+      text "🗓 기간 [글 311]"

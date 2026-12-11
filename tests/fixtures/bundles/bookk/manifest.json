@@ -1,0 +1,32 @@
+{
+  "site": "bookk",
+  "obs_date": "2026-12-10",
+  "kind": "ego",
+  "status": "ok",
+  "pages": [
+    {
+      "id": "deposit",
+      "status": "ok",
+      "final_url": "",
+      "error": "",
+      "ms": 6,
+      "files": {
+        "text": "deposit.txt",
+        "snapshot": "deposit.snap.txt"
+      }
+    },
+    {
+      "id": "deposit_p2",
+      "status": "ok",
+      "final_url": "",
+      "error": "",
+      "ms": 6,
+      "files": {
+        "text": "deposit_p2.txt",
+        "snapshot": "deposit_p2.snap.txt"
+      }
+    }
+  ],
+  "api": [],
+  "extractor_version": 1
+}

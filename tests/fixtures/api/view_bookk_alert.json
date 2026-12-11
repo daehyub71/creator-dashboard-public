@@ -1,0 +1,12 @@
+{
+  "tab": "bookk",
+  "name": "부크크",
+  "subtitle": "화면 읽기",
+  "period": {"days": 52, "from": "2026-11-10", "to": "2026-12-09", "prev_from": "2026-10-11", "prev_to": "2026-11-09"},
+  "alert": {"status": "login_required", "title": "로그인이 끊겨 오늘은 못 읽었어요", "detail": "2026-12-10 70:59 · 자동 로그인 stopped: two_factor", "data_as_of": "2026-12-08"},
+  "cards": [{"label": "저자 수익", "value": 32772, "display": "₩32,772", "delta_display": "↑ 7.2%", "direction": "up", "note": ""}],
+  "trends": [],
+  "breakdowns": [],
+  "tables": [],
+  "raw": {"date": "2026-12-10", "files": []}
+}

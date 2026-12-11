@@ -1,0 +1,368 @@
+[p9 "샘플 제목 1" | space "creator-dashboard adpost 2649493964792057929"(50): 4 managed, 7 untracked — p7* "샘플 제목 2"]
+root
+  container
+    heading
+      anchor [ref=4, loc=href:https://www.naver.com/, url=https://www.naver.com/]
+        image
+      anchor [ref=6, url=https://adpost.naver.com/main]
+        image
+    container
+      anchor [ref=2, loc=href:/notice, url=https://adpost.naver.com/notice]
+        text "[글 1]"
+      anchor [ref=2]
+        text "REDACTED"
+        text "님"
+      button [ref=7, loc=role:button[name="[글 2]"], url=https://adpost.naver.com/report/revenue#]
+        text "[글 2]"
+      button [ref=2, loc=role:button[name="메뉴"], url=https://adpost.naver.com/report/revenue#]
+        text "메뉴"
+  container
+    container
+      heading
+        anchor [ref=3, loc=role:link[name="보고서"]]
+          text "보고서"
+      tab
+        tablist
+          anchor [ref=7, loc=role:link[name="[글 3]"], url=https://adpost.naver.com/report/revenue]
+            text "[글 3]"
+        tablist
+          anchor [ref=4, loc=href:/report/payment, url=https://adpost.naver.com/report/payment]
+            text "[글 4]"
+        tablist
+          anchor [ref=35, loc=href:/report/switch, url=https://adpost.naver.com/report/switch]
+            text "[글 5] 내역"
+    container
+      heading
+        anchor [ref=68, loc=role:link[name="미디어 [글 6]"]]
+          text "미디어 [글 6]"
+      tab
+        tablist
+          anchor [ref=58, loc=href:/media/applylist, url=https://adpost.naver.com/media/applylist]
+            text "미디어 [글 7]"
+        tablist
+          anchor [ref=29, loc=href:/media/config, url=https://adpost.naver.com/media/config]
+            text "미디어 설정"
+        tablist
+          anchor [ref=67, loc=href:/media/history, url=https://adpost.naver.com/media/history]
+            text "변경 [글 8]"
+        tablist
+          anchor [ref=19, loc=href:/media/review/history, url=https://adpost.naver.com/media/review/history]
+            text "[글 9]"
+    container
+      heading
+        anchor [ref=50, loc=role:link[name="[글 10]"]]
+          text "[글 10]"
+      tablist
+        tablist
+          anchor [ref=42, loc=href:/myinfo/modify, url=https://adpost.naver.com/myinfo/modify]
+            text "[글 11]"
+        tablist
+          anchor [ref=86, loc=href:/myinfo/request-history, url=https://adpost.naver.com/myinfo/request-history]
+            text "[글 12] 내역"
+        tablist
+          anchor [ref=21, loc=href:/myinfo/restraint-history, url=https://adpost.naver.com/myinfo/restraint-history]
+            text "[글 13] 제한 [글 8]"
+        tablist
+          anchor [ref=43, loc=href:/myinfo/review-agreement, url=https://adpost.naver.com/myinfo/review-agreement]
+            text "[글 14] 동의"
+        tablist
+          anchor [ref=52, loc=href:/myinfo/leave, url=https://adpost.naver.com/myinfo/leave]
+            text "[글 15]"
+    container
+      heading
+        anchor [ref=50, loc=role:link[name="[글 16]"]]
+          text "[글 16]"
+      tab
+        tablist
+          anchor [ref=98, url=https://adpost.naver.com/help/policy]
+            text "[글 17]"
+        tablist
+          anchor [ref=18, loc=href:https://help.naver.com/alias/adpost/adpo60.naver, url=https://help.naver.com/alias/adpost/adpo80.naver]
+            text "[글 18]"
+    container
+      anchor [ref=94, loc=href:https://talk.naver.com/ct/w3x5hi, url=https://talk.naver.com/ct/w9x2hi]
+        image
+      anchor [ref=75, loc=href:https://talk.naver.com/ct/w3vjk2, url=https://talk.naver.com/ct/w3vjk2]
+        text "4:4 [글 19]"
+        paragraph
+          text "[글 20](오전) : 52:29~47:43"
+          text "[글 20](오후) : 47:02~61:06"
+          text "[글 21] 및 [글 22]"
+  container
+    table
+      table_row
+        table_cell
+    container
+      heading
+        text "수입 보고서"
+      paragraph
+        text "샘플 제목 3"
+      container
+        container
+          text "기간 설정"
+          container
+            button [ref=58, loc=role:button[name="[글 23]"]]
+              text "[글 23]"
+            button [ref=27, loc=role:button[name="[글 24]"]]
+              text "[글 24]"
+          container
+            button [ref=52, loc=role:button[name="2026.12.03"], url=https://adpost.naver.com/report/revenue#]
+              text "2026.12.03"
+            text "~"
+            button [ref=71, loc=role:button[name="2026.12.09"], url=https://adpost.naver.com/report/revenue#]
+              text "2026.12.09"
+          button [ref=22, loc=role:button[name="조회하기"]]
+            text "조회하기"
+        text "[글 25]"
+        paragraph
+          text "샘플 제목 4"
+          text "최대 조회 가능 [글 26] 90일, [글 24] 13[글 27]."
+        paragraph
+          text "샘플 제목 5"
+          text "샘플 제목 6"
+        paragraph
+          text "※ 2024년 11월 13[글 28] 노출수 집계 [글 29]."
+          text "샘플 제목 7"
+          text "샘플 제목 8"
+          text "샘플 제목 9"
+          text "샘플 제목 10"
+      container
+        heading
+          text "[글 30] 지표"
+        container
+          button [ref=35, loc=role:button[name="수입 [글 31]"]]
+            text "수입 [글 31]"
+          button [ref=76, loc=role:button[name="노출수"]]
+            text "노출수"
+          button [ref=43, loc=role:button[name="클릭수"]]
+            text "클릭수"
+        svg_root "512471 859000 35 608382 959960 75 9,2384,982 2026.12.03. 2026.12.04. 2026.12.05. 2026.12.06. 2026.12.07. 2026.12.08. 2026.12.09. 4 717 269 248 3,468 1,351 7,140"
+          text "223"
+          text "911"
+          text "311"
+          text "430"
+          text "4"
+          text "7"
+          text "989"
+          text "152"
+          text "160"
+          text "478"
+          text "4"
+          text "4"
+          text "1,300"
+          text "6,903"
+          text "2026.12.03."
+          text "2026.12.04."
+          text "2026.12.05."
+          text "2026.12.06."
+          text "2026.12.07."
+          text "2026.12.08."
+          text "2026.12.09."
+          text "4"
+          text "422"
+          text "335"
+          text "363"
+          text "8,785"
+          text "8,582"
+          text "2,577"
+      container
+        heading
+          text "[글 32] 지표"
+        unordered_list
+          list_item
+            text "·"
+            text "샘플 제목 11"
+          list_item
+            text "·"
+            text "샘플 제목 12"
+        button [ref=47, loc=role:button[name="다운로드"]]
+          text "다운로드"
+        table
+          table_row
+            table_cell
+              text "날짜"
+            table_cell
+              text "미디어"
+            table_cell
+              text "노출수"
+            table_cell
+              text "클릭수"
+            table_cell
+              text "클릭률(CTR)"
+            table_cell
+              text "수입예정액(원)"
+          table_row
+            table_cell
+              text "2026.12.03."
+              text "("
+              text "목"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=94]
+                text "[글 33]"
+            table_cell
+              text "694"
+            table_cell
+              text "6"
+            table_cell
+              text "8.32%"
+            table_cell
+              text "787"
+          table_row
+            table_cell
+              text "2026.12.04."
+              text "("
+              text "금"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=16]
+                text "[글 33]"
+            table_cell
+              text "663"
+            table_cell
+              text "4"
+            table_cell
+              text "4.51%"
+            table_cell
+              text "476"
+          table_row
+            table_cell
+              text "2026.12.05."
+              text "("
+              text "토"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=69]
+                text "[글 33]"
+            table_cell
+              text "325"
+            table_cell
+              text "8"
+            table_cell
+              text "7%"
+            table_cell
+              text "4"
+          table_row
+            table_cell
+              text "2026.12.06."
+              text "("
+              text "일"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=68]
+                text "[글 33]"
+            table_cell
+              text "518"
+            table_cell
+              text "0"
+            table_cell
+              text "6.22%"
+            table_cell
+              text "163"
+          table_row
+            table_cell
+              text "2026.12.07."
+              text "("
+              text "월"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=11]
+                text "[글 33]"
+            table_cell
+              text "243"
+            table_cell
+              text "8"
+            table_cell
+              text "7.77%"
+            table_cell
+              text "464"
+          table_row
+            table_cell
+              text "2026.12.08."
+              text "("
+              text "화"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=60]
+                text "[글 33]"
+            table_cell
+              text "188"
+            table_cell
+              text "3"
+            table_cell
+              text "4%"
+            table_cell
+              text "4"
+          table_row
+            table_cell
+              text "2026.12.09."
+              text "("
+              text "수"
+              text ")"
+            table_cell
+              text "REDACTED"
+              button [ref=16]
+                text "[글 33]"
+            table_cell
+              text "383"
+            table_cell
+              text "7"
+            table_cell
+              text "9.23%"
+            table_cell
+              text "5,904"
+          table_row
+            table_cell
+              text "합계"
+            table_cell
+              text "REDACTED"
+              button [ref=13]
+                text "[글 33]"
+            table_cell
+              text "3,262"
+            table_cell
+              text "31"
+            table_cell
+              text "9.95%"
+            table_cell
+              text "4,450"
+    table
+      table_row
+        table_cell
+  unordered_list
+    list_item
+      anchor [ref=73, loc=href:/help/agreement, url=https://adpost.naver.com/help/agreement]
+        text "[글 34]"
+    list_item
+      anchor [ref=68, loc=role:link[name="애드포스트 [글 17]"], url=https://adpost.naver.com/help/policy]
+        text "애드포스트 [글 17]"
+    list_item
+      anchor [ref=16, loc=href:https://www.naver.com/rules/privacy.html, url=https://www.naver.com/rules/privacy.html]
+        text "[글 35]"
+    list_item
+      anchor [ref=70, loc=href:https://www.naver.com/rules/youthpolicy.html, url=https://www.naver.com/rules/youthpolicy.html]
+        text "[글 36]"
+    list_item
+      anchor [ref=52, loc=href:https://help.naver.com/alias/adpost/adpo55.naver, url=https://help.naver.com/alias/adpost/adpo77.naver]
+        text "애드포스트 [글 37]"
+  unordered_list
+    list_item
+      text "[글 38] : 314-43-96869"
+    list_item
+      text "[글 39] : [글 40] 2006-697[글 41]"
+    list_item
+      text "[글 42] : [글 43]"
+    list_item
+      text "샘플 제목 13"
+  anchor [ref=68, url=http://www.navercorp.com/]
+    image
+  text "Copyright ©"
+  anchor [ref=70, loc=role:link[name="NAVER Corp."], url=http://www.navercorp.com/]
+    text "NAVER Corp."
+  text "All Rights Reserved."

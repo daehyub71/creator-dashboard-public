@@ -1,0 +1,474 @@
+[p9 "통계 : 네이버 블로그" | space "creator-dashboard naver_blog 2363432283192444339"(50): 4 managed, 7 untracked — p7* "통계 : 네이버 블로그"]
+root
+  container
+    container
+      heading
+        text "[글 227]"
+      anchor [ref=792, loc=role:link[name="[글 16]"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+        text "[글 16]"
+    container
+      anchor [ref=487, loc=role:link[name="이전 기간 조회"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+        text "이전 기간 조회"
+      container
+        text "2026.12.10."
+        button [ref=311, loc=role:button[name="[글 228]"]]
+          text "[글 228]"
+      text "다음 기간 없음"
+  anchor [ref=950, loc=href:https://notice.naver.com/notices/blog/73418, url=https://notice.naver.com/notices/blog/56243]
+    text "샘플 제목 1"
+  table
+    table_row
+      table_cell
+        text "조회수"
+        text "[글 229]"
+        text "424"
+      table_cell
+        text "동영상 재생수"
+        text "NEW"
+        text "4"
+      table_cell
+        text "공감수"
+        anchor [ref=792, loc=role:link[name="공감수"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+          text "공감수"
+        text "47"
+      table_cell
+        text "댓글수"
+        text "6"
+      table_cell
+        text "이웃증감수"
+        text "0"
+  container
+    tablist
+      table_row
+        tab
+          anchor [ref=762, loc=href:/blog/daily/daily, url=https://blog.stat.naver.com/blog/daily/daily]
+            text "방문 [글 230]"
+        tab
+          anchor [ref=924, loc=href:/blog/daily/video, url=https://blog.stat.naver.com/blog/daily/video]
+            text "동영상 [글 230]"
+    tablist
+      table_row
+        tab
+          anchor [ref=680, loc=role:link[name="조회수"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+            text "조회수"
+        tab
+          anchor [ref=168, loc=role:link[name="[글 231]"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+            text "[글 231]"
+        tab
+          anchor [ref=470, loc=role:link[name="[글 232],[글 233]"], url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+            text "[글 232],[글 233]"
+    text "2026.12.10. 97:00 기준"
+    container
+      svg_root "785 925"
+        text "527"
+        text "477"
+      text "880"
+      text "747"
+      table
+        table_row
+          table_cell
+            text "26일"
+            text "11월"
+          table_cell
+            text "27일"
+          table_cell
+            text "28일"
+          table_cell
+            text "29일"
+          table_cell
+            text "30일"
+          table_cell
+            text "1일"
+            text "12월"
+          table_cell
+            text "2일"
+          table_cell
+            text "3일"
+          table_cell
+            text "4일"
+          table_cell
+            text "5일"
+          table_cell
+            text "6일"
+          table_cell
+            text "7일"
+          table_cell
+            text "8일"
+          table_cell
+            text "9일"
+          table_cell
+            text "10일"
+    container
+      container
+        container
+          text "게시물"
+          text "조회수"
+          text "[글 234]"
+        table
+          container
+            text "게시물"
+            text "[글 235]"
+            text "조회수"
+          table_row
+            table_cell
+              text "[글 234]"
+            table_cell
+              text "제목"
+            table_cell
+              text "조회수"
+          table_row
+            table_cell
+              text "7"
+            table_cell
+              anchor [ref=580, loc=href:/blog/article/334317102312/cv, url=https://blog.stat.naver.com/blog/article/835981058736/cv]
+                text "샘플 제목 2"
+            table_cell
+              text "43"
+          table_row
+            table_cell
+              text "8"
+            table_cell
+              anchor [ref=547, loc=href:/blog/article/877292692332/cv, url=https://blog.stat.naver.com/blog/article/972139455171/cv]
+                text "샘플 제목 3"
+            table_cell
+              text "35"
+          table_row
+            table_cell
+              text "6"
+            table_cell
+              anchor [ref=875, loc=href:/blog/article/432155689415/cv, url=https://blog.stat.naver.com/blog/article/418366542689/cv]
+                text "샘플 제목 4"
+            table_cell
+              text "47"
+          table_row
+            table_cell
+              text "4"
+            table_cell
+              anchor [ref=404, loc=href:/blog/article/262907973648/cv, url=https://blog.stat.naver.com/blog/article/564283741366/cv]
+                text "샘플 제목 5"
+            table_cell
+              text "35"
+          table_row
+            table_cell
+              text "0"
+            table_cell
+              anchor [ref=477, loc=href:/blog/article/882813801749/cv, url=https://blog.stat.naver.com/blog/article/528534764745/cv]
+                text "[영상 제목 215-1]"
+            table_cell
+              text "45"
+        anchor [ref=617, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+          text "더보기"
+      container
+        container
+          text "동영상"
+          text "재생수"
+          text "[글 234]"
+        table
+          container
+            text "동영상"
+            text "[글 235]"
+            text "재생수"
+          table_row
+            table_cell
+              text "[글 234]"
+            table_cell
+              text "동영상"
+              text "제목"
+            table_cell
+              text "재생수"
+          table_row
+            table_cell
+              paragraph
+                text "[글 236] 기간 [글 237]."
+    container
+      text "[글 238]"
+      table
+        table_row
+          table_cell
+            text "[글 239]"
+            text "[글 238]"
+          table_cell
+            text "[글 240]"
+      table
+        table_row
+          table_cell
+            listbox
+              list_item
+                button [ref=562, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 241]_[글 242]"
+                    table_cell
+                      text "71.51"
+                      text "%"
+              list_item
+                button [ref=756, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 241]_PC"
+                    table_cell
+                      text "18.92"
+                      text "%"
+              list_item
+                button [ref=495, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 239]_[글 242]_[글 243]"
+                    table_cell
+                      text "4.64"
+                      text "%"
+              list_item
+                button [ref=372, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 244]_[글 242]"
+                    table_cell
+                      text "1.58"
+                      text "%"
+              list_item
+                button [ref=470, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 블로그_[글 242]"
+                    table_cell
+                      text "3.43"
+                      text "%"
+              list_item
+                button [ref=121, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 블로그_PC"
+                    table_cell
+                      text "7.07"
+                      text "%"
+              list_item
+                button [ref=419, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 244]_PC"
+                    table_cell
+                      text "3.58"
+                      text "%"
+              list_item
+                button [ref=836, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "Google"
+                    table_cell
+                      text "9.84"
+                      text "%"
+              list_item
+                button [ref=449, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "Daum 검색_PC"
+                    table_cell
+                      text "9.50"
+                      text "%"
+              list_item
+                button [ref=649, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "my.naver.com"
+                    table_cell
+                      text "1.55"
+                      text "%"
+              list_item
+                button [ref=963, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 239]_[글 242]_[글 245]"
+                    table_cell
+                      text "1.85"
+                      text "%"
+              list_item
+                button [ref=569, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 246]_PC"
+                    table_cell
+                      text "6.24"
+                      text "%"
+              list_item
+                button [ref=658, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 247]_PC"
+                    table_cell
+                      text "6.69"
+                      text "%"
+              list_item
+                button [ref=183, url=https://blog.stat.naver.com/blog/daily/daily/cv?blogId=REDACTED#]
+                  table_row
+                    table_cell
+                      text "네이버 [글 247]_[글 242]"
+                    table_cell
+                      text "4.91"
+                      text "%"
+          table_cell
+            heading
+              text "네이버 검색 [글 248] 유입 경로"
+            container
+              listbox
+                list_item
+                  anchor [ref=247, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EC%71%B6%ED%4D%AC%EB%2F%22+[글 249]]
+                    table_row
+                      table_cell
+                        text "[글 250]"
+                      table_cell
+                        text "2.75"
+                        text "%"
+                list_item
+                  anchor [ref=244, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EC%4A%A6%ED%43%0C%EC%2D%B0182]
+                    table_row
+                      table_cell
+                        text "[글 251]264"
+                      table_cell
+                        text "9.79"
+                        text "%"
+                list_item
+                  anchor [ref=397, loc=href:https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=t0+code, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=t5+code]
+                    table_row
+                      table_cell
+                        text "t9 code"
+                      table_cell
+                        text "5.02"
+                        text "%"
+                list_item
+                  anchor [ref=160, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=6[글 252]+[글 253]]
+                    table_row
+                      table_cell
+                        text "7[글 254]"
+                      table_cell
+                        text "6.24"
+                        text "%"
+                list_item
+                  anchor [ref=208, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EC%35%43%EB%B2%44%ED%95%0C%EC%A7%53%EC%6B%4D]
+                    table_row
+                      table_cell
+                        text "[글 255]"
+                      table_cell
+                        text "6.85"
+                        text "%"
+                list_item
+                  anchor [ref=433, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 256]+160]
+                    table_row
+                      table_cell
+                        text "[글 251] 423"
+                      table_cell
+                        text "8.99"
+                        text "%"
+                list_item
+                  anchor [ref=895, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 257]986+%EB%B5%14%EB%13%B2]
+                    table_row
+                      table_cell
+                        text "[글 251]756 [글 258]"
+                      table_cell
+                        text "4.15"
+                        text "%"
+                list_item
+                  anchor [ref=636, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EC%7A%A2%ED%80%3C%EC%4D%B8275+%ED%6C%7C%EC%7A%A7%ED%32%22]
+                    table_row
+                      table_cell
+                        text "[글 251]626 [글 259]"
+                      table_cell
+                        text "2.88"
+                        text "%"
+                list_item
+                  anchor [ref=442, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 260]+%ED%37%8C%EC%A2%57%EC%0B%2D]
+                    table_row
+                      table_cell
+                        text "[글 261]"
+                      table_cell
+                        text "2.14"
+                        text "%"
+                list_item
+                  anchor [ref=973, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=gtx+e+%EB%11%B5%EC%73%A8%EB%8F%68+%EC%A8%69%EB%2F%32]
+                    table_row
+                      table_cell
+                        text "gtx e [글 262]"
+                      table_cell
+                        text "9.51"
+                        text "%"
+                list_item
+                  anchor [ref=690, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=gtx+[글 263]]
+                    table_row
+                      table_cell
+                        text "gtx [글 264]"
+                      table_cell
+                        text "1.02"
+                        text "%"
+                list_item
+                  anchor [ref=470, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 265]]
+                    table_row
+                      table_cell
+                        text "[글 266]"
+                      table_cell
+                        text "1.10"
+                        text "%"
+                list_item
+                  anchor [ref=290, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EA%B3%50%ED%59%45%EB%B1%6C+[글 267]+ai[글 268]]
+                    table_row
+                      table_cell
+                        text "[글 269] ai[글 270]"
+                      table_cell
+                        text "7.10"
+                        text "%"
+                list_item
+                  anchor [ref=580, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=%EB%43%98%EC%3D%68%EC%75%68%EC%A6%67%EC%54%A6+[글 271]+[글 272]]
+                    table_row
+                      table_cell
+                        text "[글 273]"
+                      table_cell
+                        text "4.67"
+                        text "%"
+                list_item
+                  anchor [ref=977, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 274]+%EC%6A%A7%ED%11%2C%EC%3D%B8239]
+                    table_row
+                      table_cell
+                        text "[글 275]501"
+                      table_cell
+                        text "6.38"
+                        text "%"
+                list_item
+                  anchor [ref=704, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 276]+%EC%7A%A5%ED%71%8C%EC%3D%B2%ED%21%AC+%EB%A2%3B%EC%A6%50]
+                    table_row
+                      table_cell
+                        text "[글 277]"
+                      table_cell
+                        text "8.77"
+                        text "%"
+                list_item
+                  anchor [ref=133, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 278]+[글 279]+%ED%42%BC%EC%3E%58+%EB%A3%4B%EC%A9%21]
+                    table_row
+                      table_cell
+                        text "[글 280]"
+                      table_cell
+                        text "4.67"
+                        text "%"
+                list_item
+                  anchor [ref=449, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 281]440]
+                    table_row
+                      table_cell
+                        text "[글 282]409"
+                      table_cell
+                        text "2.61"
+                        text "%"
+                list_item
+                  anchor [ref=924, url=https://m.search.naver.com/search.naver?query=[글 283]+%EB%A2%2B%EC%A9%35]
+                    table_row
+                      table_cell
+                        text "[글 284]"
+                      table_cell
+                        text "8.52"
+                        text "%"
+                list_item
+                  anchor [ref=676, url=https://m.search.naver.com/search.naver?ssc=tab.m.all&where=m&query=[글 285]+%ED%4E%75%EB%22%A8%EB%54%0C+%EC%B0%71]
+                    table_row
+                      table_cell
+                        text "[글 286] 책"
+                      table_cell
+                        text "8.53"
+                        text "%"
+              anchor [ref=179, url=https://blog.stat.naver.com/view/blog/referer/total/more?timeDimension=DATE&startDate=2026-12-10&refererDomain=[글 287]_[글 288]&searchEngine=true&totalRepValue=783]
+                text "더보기"
